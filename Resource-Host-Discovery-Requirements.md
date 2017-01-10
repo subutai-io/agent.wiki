@@ -38,7 +38,7 @@ Once a resource host becomes unbound it **SHOULD** announce availability on the 
 
 Unbound resource hosts **MUST** continue to broadcast availability until their role changes. When their role changes they no longer broadcast their availability.
 
-There **MAY** be more than one peer on the LAN. In this case multiple responses **MAY** arrive. In this case the agent **MUST** send join requests to each responding peer. If no join request is accepted by any peer, the unbound resource host **MUST** keep announcing its availability.
+There **MAY** be more than one peer on the LAN. In this case multiple responses **MAY** arrive. With multiple peer responses, the agent **MUST** send join requests to each responding peer. If no join request is accepted by any peer, the unbound resource host **MUST** keep announcing its availability. Once bound to a peer, a resource host **MUST** not allow a second join operation to proceed.
 
 ### Peer Response
 
