@@ -50,9 +50,13 @@ Peers that previously rejected or abandoned a resource host **MAY** choose not t
 
 Peers **MAY** in the future have some automated rules for resource hosts joining. They may check the fingerprint for trust relationships, or even compute whether or not to accept the request. These things are beyond the scope of discovery.
 
-# Simple Service Discovery Protocol
+# Existing Discovery Protocols
 
-[Simple Service Discovery Protocol](https://en.wikipedia.org/wiki/Simple_Service_Discovery_Protocol) seems to be just what we need. It uses UDP broadcasts on port 1600 for search requests. Search responses are unicast UDP messages back. This fits our needs exactly. There's also a few open source Golang libraries out there to chose from on Github. 
+Zero configuration discovery protocols already exist that could help us out here. 
+
+## [Simple Service Discovery Protocol](https://en.wikipedia.org/wiki/Simple_Service_Discovery_Protocol)
+
+Simple Service Discovery Protocol seems to be just what we need. It uses UDP broadcasts on port 1600 for search requests. Search responses are unicast UDP messages back. This fits our needs exactly. There's also a few open source Golang libraries out there to chose from on Github. 
 
  - https://github.com/mikioh/ssdp
  - https://github.com/fromkeith/gossdp
@@ -60,3 +64,7 @@ Peers **MAY** in the future have some automated rules for resource hosts joining
  - https://github.com/kazyx/ssdprecv
 
 We **SHOULD** try SSDP before implementing a home grown protocol ourselves. The only part that we **MUST** confirm is the ability to include a PGP fingerprint in the messages. Most of these libraries also implement the UDP based HTTP (HTTPU) service for both clients and servers.
+
+## [Service Location Protocol](https://en.wikipedia.org/wiki/Service_Location_Protocol)
+
+This one is a bit more complex and probably overkill. However it's worth mentioning.
