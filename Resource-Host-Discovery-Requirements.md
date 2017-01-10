@@ -49,10 +49,10 @@ Peers should respond with a lightweight unicast UDP message to the announcing re
 Peers that previously rejected or abandoned a resource host **MAY** choose not to respond to subsequent availability announcements by unbound resource hosts. This is why the availability announcement should carry the unique identifier of the unbound resource host: the PGP fingerprint.
 
 Peers **MAY** in the future have some automated rules for resource hosts joining. They may check the fingerprint for trust relationships, or even compute whether or not to accept the request. These things are beyond the scope of discovery.
-
+(https://en.wikipedia.org/wiki/Simple_Service_Discovery_Protocol)
 # Existing Discovery Protocols
 
-Zero configuration discovery protocols already exist that could help us out here. 
+Zero configuration discovery protocols already exist that could help us out here. We **SHOULD** try an existing protocol before cooking up a home grown protocol ourselves. The only part that we **MUST** confirm is the ability to include a PGP fingerprint in the protocol's messages. 
 
 ## [Simple Service Discovery Protocol](https://en.wikipedia.org/wiki/Simple_Service_Discovery_Protocol)
 
@@ -63,8 +63,8 @@ Simple Service Discovery Protocol seems to be just what we need. It uses UDP bro
  - https://github.com/koron/go-ssdp
  - https://github.com/kazyx/ssdprecv
 
-We **SHOULD** try SSDP before implementing a home grown protocol ourselves. The only part that we **MUST** confirm is the ability to include a PGP fingerprint in the messages. Most of these libraries also implement the UDP based HTTP (HTTPU) service for both clients and servers.
+Most of these libraries also implement the UDP based HTTP (HTTPU) service for both clients and servers. SSDP looks like the ideal candidate for our needs IFF it allows us to pack PGP fingerprints into its messages.
 
 ## [Service Location Protocol](https://en.wikipedia.org/wiki/Service_Location_Protocol)
 
-This one is a bit more complex and probably overkill. However it's worth mentioning.
+This one is a bit more complex and probably overkill yet still worth mentioning.
