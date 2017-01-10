@@ -48,8 +48,13 @@ Peers that previously rejected or abandoned a resource host **MAY** choose not t
 
 Peers **MAY** in the future have some automated rules for resource hosts joining. They may check the fingerprint for trust relationships, or even compute whether or not to accept the request. These things are beyond the scope of discovery.
 
-# Implementation Considerations
+# Simple Service Discovery Protocol
 
-Although considered not "robust" enough for the enterprise, UPnP could be used here even in the enterprise. We can use a limited subset of UPnP. The [protocol part](https://en.wikipedia.org/wiki/Universal_Plug_and_Play#Protocol) uses UDP broadcasts on port 1600 for search requesets. The search response is a unicast UDP message back. This fits our needs very well. There's also a lot of Golang UPnP libraries to chose from. 
+[Simple Service Discovery Protocol](https://en.wikipedia.org/wiki/Simple_Service_Discovery_Protocol) seems to be just what we need. It uses UDP broadcasts on port 1600 for search requests. Search responses are unicast UDP messages back. This fits our needs exactly. There's also a few open source Golang libraries out there to chose from on Github. 
 
-Later on this could be used for more than just discovery: i.e. port mapping requests to UPnP Gateway Devices for resource host connectivity. This seems to be a commonly used one [here](https://github.com/huin/goupnp).
+ - https://github.com/mikioh/ssdp
+ - https://github.com/fromkeith/gossdp
+ - https://github.com/koron/go-ssdp
+ - https://github.com/kazyx/ssdprecv
+
+We **SHOULD** try SSDP before implementing a home grown protocol ourselves. The only part that we **MUST** confirm is the ability to include a PGP fingerprint in the messages. Most of these libraries also implement the UDP based HTTP (HTTPU) service for both clients and servers.
