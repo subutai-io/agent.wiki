@@ -56,7 +56,11 @@ Zero configuration discovery protocols already exist that could help us out here
 
 ## [Simple Service Discovery Protocol](https://en.wikipedia.org/wiki/Simple_Service_Discovery_Protocol)
 
-Simple Service Discovery Protocol seems to be just what we need. It uses UDP broadcasts on port 1600 for search requests. Search responses are unicast UDP messages back. This fits our needs exactly. There's also a few open source Golang libraries out there to chose from on Github. 
+Simple Service Discovery Protocol seems to be just what we need in a tight little package. It uses UDP broadcasts on port 1600 for search requests. Search responses are unicast UDP messages back. 
+
+### SSDP Golang Libraries
+
+There's also a few open source Golang libraries out there to chose from on Github. 
 
  - https://github.com/mikioh/ssdp
  - https://github.com/fromkeith/gossdp
@@ -65,8 +69,14 @@ Simple Service Discovery Protocol seems to be just what we need. It uses UDP bro
 
 Most of these libraries also implement the UDP based HTTP (HTTPU) service for both clients and servers. 
 
-SSDP looks like the ideal candidate for our needs IFF it allows us to pack PGP fingerprints into its messages. SSDP is used with UPnP which is more intended for home LAN's. However SSDP is just as applicable for the enterprise as it is for home use with UPnP. The complaints against UPnP which call it unfit for enterprise environments have to do with security at higher levels. SSDP is secure and simple. 
+### Considerations 
+
+SSDP looks like the ideal candidate for our needs. Using basically HTTP it allows us to pack PGP fingerprints into messages: maybe we can reuse an existing standard field. 
+
+SSDP is used with UPnP which is more intended for home LAN's. Seems also there might be some issues with DDoS shit storms caused by bot networks. See the Wikipedia page. SSDP may be just as applicable for the enterprise as it is for home use with UPnP if we're careful with it. SSDP gets a bad image because of complaints against UPnP's lack of authentication which makes it unfit for enterprise environments. SSDP has nothing to do with these UPnP shortfalls and is secure and simple. 
+
+There might be some scaleability issues that may make one opt for SLP. However I don't think it's a problem for the peer-per-rack configuration we're pitching in the enterprise. Plus most networks are not flat topologies anymore. 
 
 ## [Service Location Protocol](https://en.wikipedia.org/wiki/Service_Location_Protocol)
 
-This one is a bit more complex and probably overkill for our needs yet still worth mentioning. It seems to have a lot more enterprise support though. 
+SLP is a bit more complex, and probably overkill for our needs. Still it is worth mentioning. It has a lot more enterprise support and scaleability. The scale factor of SLP comes from the use of directory agents. We don't have the need for these. Peers in the enterprise or in hosting providers should not be bigger than a rack with a TOR switch for an isolated network segment.
