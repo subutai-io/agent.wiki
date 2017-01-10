@@ -38,6 +38,8 @@ Once a resource host becomes unbound it **SHOULD** announce availability on the 
 
 Unbound resource hosts **MUST** continue to broadcast availability until their role changes. When their role changes they no longer broadcast their availability.
 
+There **MAY** be more than one peer on the LAN. In this case multiple responses **MAY** arrive. In this case the agent **MUST** send join requests to each responding peer. If no join request is accepted by any peer, the unbound resource host **MUST** keep announcing its availability.
+
 ### Peer Response
 
 Peers should respond with a lightweight unicast UDP message to the announcing resource host. The unique cryptographic identity (PGP fingerprint) of the **peer** (not its resource host) should be sent with the response. Upon receiving the response, the unbound resource host should send a REST request to join the peer which a peer **MAY** reject.
