@@ -50,4 +50,4 @@ Peers **MAY** in the future have some automated rules for resource hosts joining
 
 Although considered not "robust" enough for the enterprise, UPnP could be used here even in the enterprise. We can use a limited subset of UPnP. The [protocol part](https://en.wikipedia.org/wiki/Universal_Plug_and_Play#Protocol) uses UDP broadcasts on port 1600 for search requesets. The search response is a unicast UDP message back. This fits our needs very well. There's also a lot of Golang UPnP libraries to chose from. 
 
-Later on this could be used for more than just discovery: i.e. port mapping requests to UPnP Gateway Devices for resource host connectivity.
+Later on this could be used for more than just discovery: i.e. port mapping requests to UPnP Gateway Devices for resource host connectivity. This seems to be a commonly used one [here](https://github.com/huin/goupnp).
