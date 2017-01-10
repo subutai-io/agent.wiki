@@ -63,8 +63,10 @@ Simple Service Discovery Protocol seems to be just what we need. It uses UDP bro
  - https://github.com/koron/go-ssdp
  - https://github.com/kazyx/ssdprecv
 
-Most of these libraries also implement the UDP based HTTP (HTTPU) service for both clients and servers. SSDP looks like the ideal candidate for our needs IFF it allows us to pack PGP fingerprints into its messages.
+Most of these libraries also implement the UDP based HTTP (HTTPU) service for both clients and servers. 
+
+SSDP looks like the ideal candidate for our needs IFF it allows us to pack PGP fingerprints into its messages. SSDP is used with UPnP which is more intended for home LAN's. However SSDP is just as applicable for the enterprise as it is for home use with UPnP. The complaints against UPnP which call it unfit for enterprise environments have to do with security at higher levels. SSDP is secure and simple. 
 
 ## [Service Location Protocol](https://en.wikipedia.org/wiki/Service_Location_Protocol)
 
-This one is a bit more complex and probably overkill yet still worth mentioning.
+This one is a bit more complex and probably overkill for our needs yet still worth mentioning. It seems to have a lot more enterprise support though. 
