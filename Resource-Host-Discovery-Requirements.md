@@ -20,7 +20,7 @@ Different events can change the role of a resource host:
 
 Since the role can change, the agent running on the resource host **MUST** first identify its role before taking any action. The agent **MUST** check to see if a management container has been installed on it to see if it is in the peer role. It **MUST** also check to see if the resource host it runs on is already participating in a peer to see if it is available. 
 
-## Communications and Workflow
+# Communications and Workflow
 
 Based on its role the agent will take different actions.
 
@@ -28,7 +28,7 @@ Based on its role the agent will take different actions.
 2. If bound the agent does nothing
 3. If a peer the agent responds to availability announcements
 
-### Availability Announcement
+## Availability Announcement
 
 The availability announcement **MUST** contain the unique cryptographic identity (PGP fingerprint) of the resource host. This way peers know if they've previously rejected the join request from the resource host before, and can ignore its announcements for availability.
 
@@ -38,9 +38,11 @@ Once a resource host becomes unbound it **SHOULD** announce availability on the 
 
 Unbound resource hosts **MUST** continue to broadcast availability until their role changes. When their role changes they no longer broadcast their availability.
 
+### Corner Cases
+
 There **MAY** be more than one peer on the LAN. In this case multiple responses **MAY** arrive. With multiple peer responses, the agent **MUST** send join requests to each responding peer. If no join request is accepted by any peer, the unbound resource host **MUST** keep announcing its availability. Once bound to a peer, a resource host **MUST** not allow a second join operation to proceed.
 
-### Peer Response
+## Peer Response
 
 Peers should respond with a lightweight unicast UDP message to the announcing resource host. The unique cryptographic identity (PGP fingerprint) of the **peer** (not its resource host) should be sent with the response. Upon receiving the response, the unbound resource host should send a REST request to join the peer which a peer **MAY** reject.
 
