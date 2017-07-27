@@ -2,7 +2,7 @@ The **Subutai Social Agent** performs low level operations on ***Resource Hosts*
 
 It communicates with a **Management** Server, and executes the required commands to control LXC containers. 
 
-##Initialization
+## Initialization
 The first step of Subutai Agent initialization involves reading its config file to load its required parameters.
 
 After starting, the Subutai Agent generates the required GPG-keys and SSL-certificates. If keys have already been generated the Agent reuses them.
@@ -19,7 +19,7 @@ After initialization the Agent service starts goroutines for:
 
 After all background services start initialization completes. All these goroutines continue working independently in the background.
 
-##Connection to Subutai Management Server
+## Connection to Subutai Management Server
 The primary aim of the Subutai Agent is to interact with the Management Server. 
 
 Before getting requests from the Management Server the Agent should be connected to it. After sending a connection request the Resource Host must be approved by an administrator of the peer from the Management Server's Web UI. 
@@ -50,7 +50,7 @@ After approving the Resource Host all interconnections between the Management Se
 
 The Subutai Agent tracks the connection state to the Management Server and reinitializes it if required. 
 
-##Heartbeat
+## Heartbeat
 
 When the Subutai Agent has initialized and is connected to the Management Server it starts sending heartbeats periodically. 
 
@@ -77,7 +77,7 @@ The Subutai Agent repeats sending heartbeat to the Management Server until get a
 
 We are planning to add sending incremental changes in the heartbeat to prevent sending full heartbeat every time.
 
-##Request/Response
+## Request/Response
 
 The Subutai Agent listens on a port `7070` to respond to commands. 
 
@@ -91,14 +91,14 @@ When the Management Server triggers the Agent to pull new commands, the Agent ca
 
 When a single command is executed, the Agent collects stdout and stderr outputs, the exit code of the command and sends it back to Management Server in the response. 
 
-##Command execution
+## Command execution
 The Management Server can set a time limit for command execution. The command will be interrupted when the time limit is reached. 
 
 The command could be sent in `daemon` mode. In this case the command will be never be interrupted. 
 
 Commands can be executed on the Resource Host or on any of its containers. 
 
-##Alerts
+## Alerts
 The Subutai Agent continuously collects information about the system and containers. 
 
 Following information is collected for monitoring: 
@@ -111,7 +111,7 @@ The Subutai Agent collects the latest data in memory to optimize performance for
 
 If any available alert information will be sent to the Management Server within the next heartbeat. Alerts of exceeding thresholds will keep being delivered while above the limit.  
 
-##Restore container state
+## Restore container state
 
 When new containers are cloned and started, each container stores its state in the special file. The Subutai Agent reads this state periodically to restore the container to its intended state if different. 
 
