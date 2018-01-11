@@ -8,7 +8,7 @@ You can set timezone for your convenience:
 
 `timedatectl set-timezone "Asia/Almaty"`
 
-**--since** and **--until** excepts expression in human readable format like:
+**--since** and **--until** excepts expressions in human readable format like:
 
 `journalctl -u snap.subutai.agent-service.service --since "1 hour ago" --until "10 minutes ago"`
 
@@ -25,5 +25,7 @@ Also you can filter logs by level of severity using **-p** switch. There are the
 7: debug
 ```
 
-The returned logs will contain also logs of higher severity (i.e. err log will contain **crit**, **alert** and **emerg**)
+e.g. `journalctl -p err`
+
+The returned logs will contain also logs of higher severity (i.e. **err** log will contain **crit**, **alert** and **emerg**)
 
