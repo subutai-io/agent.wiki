@@ -2,7 +2,13 @@
 
 [**Resource Host Discovery Requirements**](https://github.com/subutai-io/agent/wiki/Resource-Host-Discovery-Requirements)
 
+[**Resource Host Discovery**](https://github.com/subutai-io/agent/wiki/Service-Discovery)
+
 [**Subutai Agent Workflow**](https://github.com/subutai-io/agent/wiki/Subutai-Agent-Workflow)
+
+[**Internal REST API**](https://github.com/subutai-io/agent/wiki/Private-REST-API)
+
+[**How to collect logs**](https://github.com/subutai-io/agent/wiki/How-to-collect-logs)
 
 <details><summary><a href=https://github.com/subutai-io/agent/wiki/CLI><b>CLI</b></a></summary>
    
