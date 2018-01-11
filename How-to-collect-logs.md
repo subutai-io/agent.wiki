@@ -13,6 +13,8 @@ You can set timezone for your convenience:
 `journalctl -u snap.subutai.agent-service.service --since "1 hour ago" --until "10 minutes ago"`
 
 Also you can filter logs by level of severity using **-p** switch. There are the following log levels:
+
+```
 0: emerg
 1: alert
 2: crit
@@ -21,6 +23,7 @@ Also you can filter logs by level of severity using **-p** switch. There are the
 5: notice
 6: info
 7: debug
+```
 
 The returned logs will contain also logs of higher severity (i.e. err log will contain **crit**, **alert** and **emerg**)
 
