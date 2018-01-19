@@ -26,11 +26,11 @@ API to handle agent
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| limit | query |  | No | integer |
-| containersOnly | query |  | No | boolean |
-| templatesOnly | query |  | No | boolean |
-| withAncestors | query |  | No | boolean |
-| withParents | query |  | No | boolean |
+| limit | query | Limit of returned entries on response | No | integer |
+| containersOnly | query | Parameter to return containers only | No | boolean |
+| templatesOnly | query | Parameter to return templates only | No | boolean |
+| withAncestors | query | Parameter to return containers/templates with ancestors | No | boolean |
+| withParents | query | Parameter to return containers/templates with parents | No | boolean |
 
 **Responses**
 
@@ -49,7 +49,7 @@ API to handle agent
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| container | path |  | Yes | string |
+| container | path | Container to be attached | Yes | string |
 
 **Responses**
 
@@ -67,12 +67,12 @@ API to handle agent
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| name | path |  | Yes | string |
-| containersOnly | query |  | No | boolean |
-| templatesOnly | query |  | No | boolean |
-| detailedInfo | query |  | No | boolean |
-| withAncestors | query |  | No | boolean |
-| withParents | query |  | No | boolean |
+| name | path | Name of container | Yes | string |
+| containersOnly | query | Parameter to return containers only | No | boolean |
+| templatesOnly | query | Parameter to return templates only | No | boolean |
+| withAncestors | query | Parameter to return containers/templates with ancestors | No | boolean |
+| withParents | query | Parameter to return containers/templates with parents | No | boolean |
+| detailedInfo | query | Parameter to return detailed info | No | boolean |
 
 **Responses**
 
@@ -86,12 +86,12 @@ API to handle agent
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| name | path |  | Yes | string |
-| containersOnly | query |  | No | boolean |
-| templatesOnly | query |  | No | boolean |
-| detailedInfo | query |  | No | boolean |
-| withAncestors | query |  | No | boolean |
-| withParents | query |  | No | boolean |
+| name | path | Name of container | Yes | string |
+| containersOnly | query | Parameter to return containers only | No | boolean |
+| templatesOnly | query | Parameter to return templates only | No | boolean |
+| withAncestors | query | Parameter to return containers/templates with ancestors | No | boolean |
+| withParents | query | Parameter to return containers/templates with parents | No | boolean |
+| detailedInfo | query | Parameter to return detailed info | No | boolean |
 
 **Responses**
 
@@ -162,8 +162,8 @@ The clone options are not intended for manual use: unless you're confident about
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| parent | path |  | Yes | string |
-| child | path |  | Yes | string |
+| parent | path | Parent name | Yes | string |
+| child | path | Child name | Yes | string |
 | body | body |  | No | [cloneArgs](#cloneargs) |
 
 **Responses**
@@ -217,7 +217,7 @@ A Subutai template is a "locked down" container only to be used for cloning purp
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| container | path |  | Yes | string |
+| container | path | Container name | Yes | string |
 | body | body |  | No | [demoteOptions](#demoteoptions) |
 
 **Responses**
@@ -236,7 +236,7 @@ A Subutai template is a "locked down" container only to be used for cloning purp
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| container | path |  | Yes | string |
+| container | path | Container name | Yes | string |
 | body | body |  | No | [promoteOptions](#promoteoptions) |
 
 **Responses**
@@ -257,7 +257,7 @@ Configuration values for template metadata parameters can be overridden on expor
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| container | path |  | Yes | string |
+| container | path | Container name | Yes | string |
 | body | body |  | No | [exportOptions](#exportoptions) |
 
 **Responses**
@@ -276,8 +276,8 @@ Configuration values for template metadata parameters can be overridden on expor
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| container | path |  | Yes | string |
-| name | path |  | Yes | string |
+| container | path | Container name | Yes | string |
+| name | path | New name | Yes | string |
 
 **Responses**
 
@@ -295,8 +295,8 @@ Configuration values for template metadata parameters can be overridden on expor
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| ID | path |  | Yes | string |
-| vlan | query |  | No | boolean |
+| ID | path | container name or vlan id | Yes | string |
+| vlan | query | If true the ID is a vlan, if false is a container name | No | boolean |
 
 **Responses**
 
@@ -314,7 +314,7 @@ Configuration values for template metadata parameters can be overridden on expor
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| container | path |  | Yes | string |
+| container | path | Container name | Yes | string |
 | body | body |  | No | [importOptions](#importoptions) |
 
 **Responses**
@@ -333,7 +333,7 @@ Configuration values for template metadata parameters can be overridden on expor
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| command | query |  | Yes | string |
+| command | query | Commands available:  ipaddr, ports, os, quota, system | Yes | string |
 
 **Responses**
 
@@ -351,8 +351,8 @@ Configuration values for template metadata parameters can be overridden on expor
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| start | query |  | Yes | string |
-| end | query |  | Yes | string |
+| start | query | Start date. Date Example: 2006-01-02 15:04:05 | Yes | string |
+| end | query | End date.  Date Example: 2006-01-02 15:04:05 | Yes | string |
 
 **Responses**
 
@@ -388,8 +388,8 @@ Configuration values for template metadata parameters can be overridden on expor
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| source | path |  | Yes | string |
-| newname | path |  | Yes | string |
+| source | path | Source name | Yes | string |
+| newname | path | New name | Yes | string |
 
 **Responses**
 
@@ -407,9 +407,9 @@ Configuration values for template metadata parameters can be overridden on expor
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| container | path |  | Yes | string |
-| date | query |  | No | string |
-| newcontainer | query |  | No | string |
+| container | path | Container name | Yes | string |
+| date | query | Date argument | No | string |
+| newcontainer | query | Name of new container | No | string |
 
 **Responses**
 
@@ -427,7 +427,7 @@ Configuration values for template metadata parameters can be overridden on expor
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| container | path |  | Yes | string |
+| container | path | Container name | Yes | string |
 
 **Responses**
 
@@ -445,7 +445,7 @@ Configuration values for template metadata parameters can be overridden on expor
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| container | path |  | Yes | string |
+| container | path | Container name | Yes | string |
 
 **Responses**
 
@@ -464,8 +464,8 @@ The second type of update, a Resource Host update, checks the Ubuntu Store and c
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| container | path |  | Yes | string |
-| check | query |  | Yes | boolean |
+| container | path | Container name | Yes | string |
+| check | query | Just check for updates, don't update | Yes | boolean |
 
 **Responses**
 
@@ -599,12 +599,6 @@ P2P is a base layer for Subutai environment networking: all containers in same e
 ##### ***GET***
 **Description:** performs tunnel check and shows "alive" tunnels
 
-**Parameters**
-
-| Name | Located in | Description | Required | Schema |
-| ---- | ---------- | ----------- | -------- | ---- |
-| command | query |  | Yes | string |
-
 **Responses**
 
 | Code | Description | Schema |
@@ -616,12 +610,6 @@ P2P is a base layer for Subutai environment networking: all containers in same e
 ---
 ##### ***GET***
 **Description:** reads list, checks tunnel ttl, its state and then adds or removes required tunnels
-
-**Parameters**
-
-| Name | Located in | Description | Required | Schema |
-| ---- | ---------- | ----------- | -------- | ---- |
-| command | query |  | Yes | string |
 
 **Responses**
 
@@ -639,8 +627,8 @@ P2P is a base layer for Subutai environment networking: all containers in same e
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| socket | path |  | Yes | string |
-| pid | query |  | No | string |
+| socket | path | Socket name | Yes | string |
+| pid | query | PID | No | string |
 
 **Responses**
 
@@ -656,9 +644,9 @@ P2P is a base layer for Subutai environment networking: all containers in same e
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| socket | path |  | Yes | string |
-| timeout | query |  | No | string |
-| global | query |  | No | boolean |
+| socket | path | Socket name | Yes | string |
+| timeout | query | Tunnels may also be set to be permanent (default) or temporary (ttl in seconds). The default destination port is 22. | No | string |
+| global | query | There are two types of channels - local (default), which is created from destination address to host and global, from destination to Subutai Helper node. | No | boolean |
 
 **Responses**
 
@@ -688,7 +676,7 @@ P2P is a base layer for Subutai environment networking: all containers in same e
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| iface | path |  | Yes | string |
+| iface | path | Network interface name | Yes | string |
 
 **Responses**
 
@@ -706,10 +694,10 @@ P2P is a base layer for Subutai environment networking: all containers in same e
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
-| tunnel | path |  | Yes | string |
-| remoteip | query |  | Yes | string |
-| vlan | query |  | Yes | string |
-| vni | query |  | Yes | string |
+| tunnel | path | Tunnel name | Yes | string |
+| remoteip | query | Remote IP | Yes | string |
+| vlan | query | Virtual local network | Yes | string |
+| vni | query | Virtual Network Interface | Yes | string |
 
 **Responses**
 
@@ -731,9 +719,9 @@ P2P is a base layer for Subutai environment networking: all containers in same e
 
 | Name | Type | Description | Required |
 | ---- | ---- | ----------- | -------- |
-| name | string |  | Yes |
-| parent | string |  | No |
-| ancestor | string |  | No |
+| name | string | Name of container | Yes |
+| parent | string | Name of container's parent | No |
+| ancestor | string | Name of container's ancestor | No |
 
 ### proxyArgs  
 
@@ -743,7 +731,7 @@ P2P is a base layer for Subutai environment networking: all containers in same e
 | node | string |  | No |
 | policy | string |  | No |
 | cert | string |  | No |
-| domain | boolean |  | No |
+| domain | string |  | No |
 
 ### quotaArgs  
 
