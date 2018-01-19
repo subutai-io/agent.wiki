@@ -23,7 +23,7 @@ Option `-t` is intended to check the origin of new container creation request du
 The clone options are not intended for manual use: unless you're confident about what you're doing. Use default clone format without additional options to create Subutai containers. 
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

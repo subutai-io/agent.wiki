@@ -17,7 +17,7 @@ Description:
 Config binding allows read and write container's configuration file through command line.
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

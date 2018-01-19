@@ -22,7 +22,7 @@ Subutai's p2p command controls and configures the peer-to-peer network structure
 [How p2p works?](https://github.com/subutai-io/p2p/wiki/How-it-works)
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

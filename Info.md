@@ -17,7 +17,7 @@ Description:
 The info command's purposed is to display common system information, such as external IP address to access the container host, quotas, its CPU model, RAM size, etc. It's mainly used for internal SS needs. 
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

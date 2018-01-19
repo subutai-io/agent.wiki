@@ -56,7 +56,7 @@ TODO: multi-domain support on single socket is not implemented yet.
 note: partially, new binding overlaps with subutai proxy command, but in sake of compatibility we should keep both of them for a while
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

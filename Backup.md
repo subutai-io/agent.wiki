@@ -23,7 +23,7 @@ A changelog file can be found next to backups archive (container_datetime_change
 [Container backup](https://github.com/subutai-io/subos/wiki/Container-backup-feature)
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

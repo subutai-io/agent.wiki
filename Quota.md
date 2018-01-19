@@ -25,7 +25,7 @@ The threshold value represents a percentage for each resource. Once resource con
 The clone operation, sets no quotas and thresholds for new containers; quotas need to be configured with quota command after a clone operation.
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

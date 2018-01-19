@@ -10,7 +10,7 @@ Description:
 Renames a Subutai container impacting filesystem paths, configuration values, etc.
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

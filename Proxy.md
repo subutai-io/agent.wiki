@@ -34,7 +34,7 @@ The proxy binding is used to manage Subutai reverse proxies. Each proxy subcomma
 The reverse proxy functionality supports three common load balancing strategies - round-robin, load based and "sticky" sessions. It can also accept SSL certificates in .pem file format and install it for a domain.  
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

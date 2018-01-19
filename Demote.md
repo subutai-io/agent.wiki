@@ -18,7 +18,7 @@ A Subutai template is a "locked down" container only to be used for cloning purp
 Demoted container will use NAT network interface and dynamic IP address if opposite options are not specified.
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

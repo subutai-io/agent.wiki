@@ -118,3 +118,9 @@ When new containers are cloned and started, each container stores its state in t
 So if a container was started, after system restart the Subutai Agent will start all containers that were active. Stopped containers will be kept in the stopped state.  
 
 A special protection mechanism is used to restore system to its intended state. If a container is broken, the Subutai Agent tries to restore its state 5 times with some delay. If not successful, the container is marked as broken and future restore operations are abandoned the broken container.
+
+<!--
+PARENT_PATH: /
+ORIGIN: github
+-->
+

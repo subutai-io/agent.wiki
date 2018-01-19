@@ -19,7 +19,7 @@ Container updates simply perform apt-get `update` and `upgrade` operations insid
 The second type of update, a Resource Host update, checks the Subutai repository and compares available snap packages with those currently installed in the system and, if a newer version is found, it downloads and installs it. Please note, system security policies requires that such commands should be performed by the superuser manually, otherwise an application's attempt to update itself will be blocked.
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

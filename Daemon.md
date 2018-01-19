@@ -8,7 +8,7 @@ The daemon command starts the Subutai agent process. On startup the daemon immed
 [Subutai Agent workflow](https://github.com/subutai-io/subos/wiki/Subutai-Agent-workflow)
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

@@ -80,3 +80,9 @@ There might be some scaleability issues that may make one opt for SLP. However I
 ## [Service Location Protocol](https://en.wikipedia.org/wiki/Service_Location_Protocol)
 
 SLP is a bit more complex, and probably overkill for our needs. Still it is worth mentioning. It has a lot more enterprise support and scaleability. The scale factor of SLP comes from the use of directory agents. We don't have the need for these. Peers in the enterprise or in hosting providers should not be bigger than a rack with a TOR switch for an isolated network segment.
+
+<!--
+PARENT_PATH: /
+ORIGIN: github
+-->
+

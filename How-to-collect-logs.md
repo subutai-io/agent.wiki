@@ -29,3 +29,8 @@ e.g. `journalctl -p err`
 
 The returned logs will contain also logs of higher severity (i.e. **err** log will contain **crit**, **alert** and **emerg**)
 
+<!--
+PARENT_PATH: /
+ORIGIN: github
+-->
+

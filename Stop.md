@@ -10,7 +10,7 @@ Description:
 Stops a Subutai container with an additional state check.
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

@@ -53,3 +53,9 @@ There are some filters that can be applied to avoid collisions:
 Subutai Agent saves information about the Management server to the internal database to allow CLI interact with it bypassing discovery. 
 
 Subutai CLI just use stored addresses when it's required. 
+
+<!--
+PARENT_PATH: /
+ORIGIN: github
+-->
+

@@ -15,7 +15,7 @@ Description:
 Hostname command changes container or RH configs to apply a new name for the it. Used for internal SS purposes.
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

@@ -39,7 +39,7 @@ first element in response array is system information, second - IP address:
     }]`
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

@@ -21,7 +21,7 @@ Subutai VXLAN is network layer built on top of P2P swarms and intended to be env
 ![Subutai network layers](https://cloud.githubusercontent.com/assets/13515865/19625492/fc15aee6-993b-11e6-8676-f81490d805b7.png)
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 

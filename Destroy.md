@@ -18,7 +18,7 @@ The destroy command always runs each step in "force" mode to provide reliable de
 Flag `-v` tells to the command to consider passed argument as environment VLAN tag and destroy all related components, such as containers, network interfaces, gateways, proxy configurations, etc.     
 
 <!--
-PARENT_PATH: CLI
+PARENT_PATH: /CLI
 ORIGIN: github
 -->
 
