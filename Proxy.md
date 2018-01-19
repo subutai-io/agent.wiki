@@ -32,3 +32,9 @@ The reverse proxy component in Subutai provides and easy way to assign domain na
 The proxy binding is used to manage Subutai reverse proxies. Each proxy subcommand works with config patterns: adding, removing or checking certain lines, and reloading the proxy daemon if needed, etc.  
 
 The reverse proxy functionality supports three common load balancing strategies - round-robin, load based and "sticky" sessions. It can also accept SSL certificates in .pem file format and install it for a domain.  
+
+<!--
+PARENT_PATH: CLI
+ORIGIN: github
+-->
+

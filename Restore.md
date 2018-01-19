@@ -8,3 +8,9 @@ Example:
 Description:
 
 Restores a Subutai container to a snapshot at a specified timestamp if such a backup archive is available. 
+
+<!--
+PARENT_PATH: CLI
+ORIGIN: github
+-->
+

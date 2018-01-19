@@ -22,3 +22,9 @@ The export sub command prepares an archive from a template in the `/mnt/lib/lxc/
 Export consist of two steps if the target is a container: container promotion to template (see "promote" command) and packing the template into the archive. If already a template just the packing of the archive takes place.
 
 Configuration values for template metadata parameters can be overridden on export, like the recommended container size when the template is cloned using -s option. The template's version can also specified on export so the import command can use it to request specific versions. 
+
+<!--
+PARENT_PATH: CLI
+ORIGIN: github
+-->
+

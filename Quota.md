@@ -23,4 +23,9 @@ Quota command controls container's quotas and thresholds. Available resources:
 The threshold value represents a percentage for each resource. Once resource consumption exceeds this threshold it triggers an alert.
 
 The clone operation, sets no quotas and thresholds for new containers; quotas need to be configured with quota command after a clone operation.
-   
+
+<!--
+PARENT_PATH: CLI
+ORIGIN: github
+-->
+

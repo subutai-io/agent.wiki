@@ -16,3 +16,9 @@ Data aggregation in the time-series database has following configuration:
 - last week is in 5 minute intervals
   
 After 7 days all statistics is are overwritten by new incoming data.
+
+<!--
+PARENT_PATH: CLI
+ORIGIN: github
+-->
+

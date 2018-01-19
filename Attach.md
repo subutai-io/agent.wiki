@@ -15,3 +15,9 @@ Description:
 
 Allows user to use container's TTY. `<container name>` - should be available running Subutai container, otherwise command will return error message and non-zero exit code. 
 This command is **not fully implemented**, please use `lxc-attach <container name>` command instead.
+
+<!--
+PARENT_PATH: CLI
+ORIGIN: github
+-->
+

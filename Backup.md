@@ -21,3 +21,9 @@ All deltas are compressed to archives in `/mnt/backups/` directory (container_da
 A changelog file can be found next to backups archive (container_datetime_changelog.txt or container_datetime_Full_changelog.txt) which contains a list of changes made between two backups.
 
 [Container backup](https://github.com/subutai-io/subos/wiki/Container-backup-feature)
+
+<!--
+PARENT_PATH: CLI
+ORIGIN: github
+-->
+

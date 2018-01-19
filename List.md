@@ -17,3 +17,9 @@ Examples:
 Description:
 
 The list command shows a listing of Subutai instances with information such as IP address, parent template, etc.
+
+<!--
+PARENT_PATH: CLI
+ORIGIN: github
+-->
+

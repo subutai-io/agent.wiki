@@ -37,3 +37,9 @@ first element in response array is system information, second - IP address:
      "output": "192.168.0.101",  
      "exitcode": "0"  
     }]`
+
+<!--
+PARENT_PATH: CLI
+ORIGIN: github
+-->
+

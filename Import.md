@@ -25,3 +25,9 @@ The template's version may be specified with the `-v` option. By default import 
 The repository supports public, group private (shared), and private files. Import without specifying a security token can only access public templates.  
 
 `subutai import management` is a special operation which differs from the import of other templates. Besides the usual template deployment operations, "import management" demotes the template, starts its container, transforms the host network, and forwards a few host ports, etc. 
+
+<!--
+PARENT_PATH: CLI
+ORIGIN: github
+-->
+
