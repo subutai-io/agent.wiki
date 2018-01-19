@@ -19,9 +19,13 @@
 <details><summary><a href=https://github.com/subutai-io/agent/wiki/CLI><b>CLI</b></a></summary>
 
    [Vxlan](https://github.com/subutai-io/agent/wiki/Vxlan)
+
    [Info](https://github.com/subutai-io/agent/wiki/Info)
+
    [Destroy](https://github.com/subutai-io/agent/wiki/Destroy)
+
    [Rename](https://github.com/subutai-io/agent/wiki/Rename)
+
    [Proxy](https://github.com/subutai-io/agent/wiki/Proxy)
    [Config](https://github.com/subutai-io/agent/wiki/Config)
    [Backup](https://github.com/subutai-io/agent/wiki/Backup)
