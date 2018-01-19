@@ -1,14 +1,9 @@
 
 [**Container backup feature**](https://github.com/subutai-io/agent/wiki/Container-backup-feature)
-
 [**How to collect logs**](https://github.com/subutai-io/agent/wiki/How-to-collect-logs)
-
 [**Private REST API**](https://github.com/subutai-io/agent/wiki/Private-REST-API)
-
 [**Resource Host Discovery Requirements**](https://github.com/subutai-io/agent/wiki/Resource-Host-Discovery-Requirements)
-
 [**Service Discovery**](https://github.com/subutai-io/agent/wiki/Service-Discovery)
-
 [**Subutai Agent Workflow**](https://github.com/subutai-io/agent/wiki/Subutai-Agent-Workflow)
 
 <details><summary><a href=https://github.com/subutai-io/agent/wiki/Uncategorized><b>Uncategorized</b></a></summary>
