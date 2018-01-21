@@ -1,3 +1,5 @@
+# Resource Host Discovery Requirements
+
 # Introduction
 
 Unbound resource hosts are resource hosts that are not part of a peer. These resource hosts may be newly created or may have been removed from a peer previously. Either way, they **MUST** announce their availability as unbound resource hosts. 
