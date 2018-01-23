@@ -3,14 +3,12 @@
 
 Options:
 
-    --torrent	                     use BitTorrent for downloading (experimental)
-    --version, -v <string version>	 template version
     --token, -t <string token>	     token to access private templates in global repository
 
 Examples:
 
     subutai import master
-    subutai import -v 4.0.2-dev management
+    subutai import management
 
 Description:
 
@@ -20,7 +18,7 @@ If Internet access is lost, or it is not possible to upload custom templates to 
 
 The import binding handles security checks to confirm the authenticity and integrity of templates. Besides using strict SSL connections for downloads, it verifies the fingerprint and its checksum for each template: an MD5 hash sum signed with author's GPG key. Import executes different integrity and authenticity checks of the template transparent to the user to protect system integrity from all possible risks related to template data transfers over the network.  
 
-The template's version may be specified with the `-v` option. By default import retrieves the latest available template version from repository.
+The import binding retrieves the latest available template version from repository.
 
 The repository supports public, group private (shared), and private files. Import without specifying a security token can only access public templates.  
 
