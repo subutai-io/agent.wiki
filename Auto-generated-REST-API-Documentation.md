@@ -1,7 +1,5 @@
-# Auto Generated REST API Documentation
+# Agent API
 
-Agent API
-=========
 API to handle agent
 
 

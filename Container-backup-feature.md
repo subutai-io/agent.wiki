@@ -1,5 +1,3 @@
-# Container Backup Feature
-
 The container backup feature is used to block level backup container filesystems to local storage.
 
 The feature is designed to use the snapshotting capabilities of copy-on-write file systems. We had started by first supporting ZFS, however due to licensing issues we switched to using BTRFS. Subutai containers use BTRFS sub-volumes for their filesystem backing stores. We take snapshots off these file systems.
