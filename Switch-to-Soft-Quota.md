@@ -19,6 +19,7 @@ STABILITY STATUS
        instability. The situation is gradually improving but currently (4.7)
        there are still issues found and fixed.
 ```
+We have experienced occasional failures where btrfs became read-only.  While the exact cause of this has not yet been determined it is strongly suspected that it could also be related to quotas.
 
 ## Solution
 
