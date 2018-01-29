@@ -29,6 +29,10 @@ e.g. `journalctl -p err`
 
 The returned logs will contain also logs of higher severity (i.e. **err** log will contain **crit**, **alert** and **emerg**)
 
+Using syslog: `cat /var/log/syslog | grep agent-service`
+
+Using internal CLI command: `subutai log subutai`
+
 <!--
 PARENT_PATH: /
 ORIGIN: github
