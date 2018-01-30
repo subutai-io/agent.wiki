@@ -23,7 +23,7 @@ We have experienced occasional failures where btrfs became read-only.  While the
 
 ## Solution
 
-1. Remove all use of btrfs quotas from the agent
+1. Keep btrfs hard quotas but set them to a size 2-3 * the desired container size (just to catch run-away containers)
 
 2. Implement two timed checks running every X hours (X need to be agreed upon but shouldn't need to run often - 6 hours is probably about right) which will perform the following checks:
 
@@ -32,3 +32,13 @@ We have experienced occasional failures where btrfs became read-only.  While the
     2. Check if container usage is > 1.5 * container quota - if so - stop container
 
 This way, the owner of the container will receive a warning when he's getting close to having used his allocated space, but he will have plenty of time to clean up or migrate to a larger container.  Also if container end up stopped, the user can restart the container and recover (either by cleaning up or migrating).
+
+For performance reasons the btrfs tool should be used to check:
+
+```
+sudo btrfs fi df /var/snap/subutai-master/common/lxc/<container>/
+Data, single: total=2.01GiB, used=543.50MiB
+System, DUP: total=8.00MiB, used=16.00KiB
+Metadata, DUP: total=1.00GiB, used=48.19MiB
+GlobalReserve, single: total=16.00MiB, used=0.00B
+```
