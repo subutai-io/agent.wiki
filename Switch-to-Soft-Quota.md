@@ -42,3 +42,5 @@ System, DUP: total=8.00MiB, used=16.00KiB
 Metadata, DUP: total=1.00GiB, used=48.19MiB
 GlobalReserve, single: total=16.00MiB, used=0.00B
 ```
+
+Related issue for comments https://github.com/subutai-io/base/issues/2226
