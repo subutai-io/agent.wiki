@@ -33,6 +33,7 @@ Using syslog: `cat /var/log/syslog | grep agent-service`
 
 Using internal CLI command: `subutai log subutai`
 
+Syslog: `dmesg -T`
 <!--
 PARENT_PATH: /
 ORIGIN: github
