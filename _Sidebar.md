@@ -42,8 +42,8 @@
 
 <details><summary><a href=https://github.com/subutai-io/agent/wiki/REST-API><b>REST API</b></a></summary>
 
-[Private REST API](https://github.com/subutai-io/agent/wiki/Private-REST-API)
-[Auto generated REST API Documentation](https://github.com/subutai-io/agent/wiki/Auto-generated-REST-API-Documentation)
+   [Private REST API](https://github.com/subutai-io/agent/wiki/Private-REST-API)    
+   [Auto generated REST API Documentation](https://github.com/subutai-io/agent/wiki/Auto-generated-REST-API-Documentation)
 </details>
 
 <details><summary><a href=https://github.com/subutai-io/agent/wiki/Uncategorized><b>Uncategorized</b></a></summary>
