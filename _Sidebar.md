@@ -1,13 +1,14 @@
 [**Subutai Agent Workflow**](https://github.com/subutai-io/agent/wiki/Subutai-Agent-Workflow)
 
-[**Container backup feature**](https://github.com/subutai-io/agent/wiki/Container-backup-feature)
-
-[**How to collect logs**](https://github.com/subutai-io/agent/wiki/How-to-collect-logs)
-
-
 [**Resource Host Discovery Requirements**](https://github.com/subutai-io/agent/wiki/Resource-Host-Discovery-Requirements)
 
 [**Service Discovery**](https://github.com/subutai-io/agent/wiki/Service-Discovery)
+
+<details><summary><a href=https://github.com/subutai-io/agent/wiki/Maintenance><b>Maintenance</b></a></summary>
+
+   [Container backup feature](https://github.com/subutai-io/agent/wiki/Container-backup-feature)
+   [How to collect logs](https://github.com/subutai-io/agent/wiki/How-to-collect-logs)
+</details>
 
 <details><summary><a href=https://github.com/subutai-io/agent/wiki/CLI><b>CLI</b></a></summary>
    
