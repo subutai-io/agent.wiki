@@ -4,6 +4,8 @@
 
 [**Service Discovery**](https://github.com/subutai-io/agent/wiki/Service-Discovery)
 
+[**Ansible Module**](https://github.com/subutai-io/ansible)
+
 <details><summary><a href=https://github.com/subutai-io/agent/wiki/Maintenance><b>Maintenance</b></a></summary>
 
    [Container backup feature](https://github.com/subutai-io/agent/wiki/Container-backup-feature)
@@ -48,6 +50,4 @@
 </details>
 
 <details><summary><a href=https://github.com/subutai-io/agent/wiki/Uncategorized><b>Uncategorized</b></a></summary>
-   
-   [Auto generated REST API Documentation](https://github.com/subutai-io/agent/wiki/Auto-generated-REST-API-Documentation)    
 </details>
