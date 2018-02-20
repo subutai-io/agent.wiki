@@ -34,7 +34,6 @@
    [promote](https://github.com/subutai-io/agent/wiki/promote)    
    [proxy](https://github.com/subutai-io/agent/wiki/proxy)    
    [quota](https://github.com/subutai-io/agent/wiki/quota)    
-   [rename](https://github.com/subutai-io/agent/wiki/rename)    
    [restore](https://github.com/subutai-io/agent/wiki/restore)    
    [start](https://github.com/subutai-io/agent/wiki/start)    
    [stop](https://github.com/subutai-io/agent/wiki/stop)    
