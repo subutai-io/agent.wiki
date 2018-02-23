@@ -2,5 +2,5 @@ Subutai Agent is a daemon written in Golang whose main task is to receive comman
 
 Behind such a seemingly simple task are complex procedures like bidirectional ssl communication, gpg message encryption, different health and security checks, etc.  
 
-Please visit https://subut.ai for more information
+Please visit https://subutai.io for more information
 
