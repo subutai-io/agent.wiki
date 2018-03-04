@@ -15,7 +15,7 @@ Snapshots are stored under the same path without _Full_ tag in archive name.
 All archives of binary deltas use the following naming format and placement on the filesystem - _/var/snap/subutai/common/lxc/backups/container_datetime.tar.gz_ (or container_datetime_Full.tar.gz, for full backups).  
 A changelog file is placed under _/var/snap/subutai/common/lxc/backups_ with the same base filename but with suffix _changelog.txt (_container_datetime_Full_changelog.txt_).
 
-```/var/snap/subutai/common/lxc/backups/
+```
 /var/snap/subutai/common/lxc/backups/
 |-- container_name
 |   |-- 1477297700_Full
