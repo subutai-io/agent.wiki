@@ -1,5 +1,3 @@
-# Agent API
-
 API to handle agent
 
 **Version:** 0.0.1
