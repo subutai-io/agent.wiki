@@ -5,12 +5,15 @@ Options:
 
     --ipaddr, -i "<IPv4>/<mask> <vlan tag>"	            set container IP address and VLAN
     --env, -e <string id>	                            set environment id for container    
-    --token, -t <string token>	                        token to verify with MH  
+    --token, -t <string token>	                            token to verify with MH  
+    -k <cdn token>                                          CDN token to clone private/shared templates
 
 Examples:
   
     subutai clone master container1
     subutai clone -i "192.168.0.200/24 10" zabbix z1
+    subutai clone id:{template-id-here} foo
+    subutai clone foo@tom:1.0.0
 
 Description:
 
@@ -21,6 +24,9 @@ Option `-e` writes the environment ID string inside new container.
 Option `-t` is intended to check the origin of new container creation request during environment build. This is one of the security checks which makes sure that each container creation request is authorized by registered user.
 
 The clone options are not intended for manual use: unless you're confident about what you're doing. Use default clone format without additional options to create Subutai containers. 
+
+A concrete template can be referenced while cloning by specifying its ID e.g. `subutai clone id:{template-id-here} foo`
+Or a full template reference can be used to always specify a concrete version of a template of a concrete owner, e.g. `subutai clone foo@tom:1.0.0` (name@owner:version)
 
 <!--
 PARENT_PATH: /CLI
