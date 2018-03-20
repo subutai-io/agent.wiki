@@ -5,7 +5,7 @@ Options:
 
     --ipaddr, -i "<IPv4>/<mask> <vlan tag>"	            set container IP address and VLAN
     --env, -e <string id>	                            set environment id for container    
-    --token, -t <string token>	                        token to verify with MH  
+    --token, -t <string token>	                    token to verify with MH  
     -k <cdn token>                                      CDN token to clone private/shared templates
 
 Examples:
