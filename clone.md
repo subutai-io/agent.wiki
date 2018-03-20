@@ -17,7 +17,7 @@ Examples:
 
 Description:
 
-The clone command creates new `<container>` from a Subutai `<template>`. If the specified template argument is not deployed in system, Subutai first tries to import it, and if import succeeds, it then continues to clone from the imported template image. By default, clone will use the NAT-ed network interface with IP address received from the Subutai DHCP server, but this behavior can be changed with command options described below.
+The clone command creates new `<container>` from a Subutai `<template>`. If the specified template argument is not deployed in system, Subutai first tries to import it, and if import succeeds, it then continues to clone from the imported template image (see [import](https://github.com/subutai-io/agent/wiki/import) for details). By default, clone will use the NAT-ed network interface with IP address received from the Subutai DHCP server, but this behavior can be changed with command options described below.
   
 If `-i` option is defined, separate bridge interface will be created in specified VLAN and new container will receive static IP address.  
 Option `-e` writes the environment ID string inside new container.
