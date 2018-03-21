@@ -13,7 +13,7 @@ Examples:
     subutai clone master container1
     subutai clone -i "192.168.0.200/24 10" zabbix z1
     subutai clone id:73e95ab2-b9f8-4ca9-bbf4-34e22fc6ebfc foo
-    subutai clone foo@tom:1.0.0
+    subutai clone foo@tom:1.0.0 -k 637b4cb391f0189adfe77ab4b3b4a85730a6f0af13b3751c491b2665d3118770
 
 Description:
 
