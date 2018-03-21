@@ -3,7 +3,7 @@
 
 Options:
 
-    --token, -t <token>               (Mandatory!) sets the user token for uploading template to CDN
+    --token, -t <token>               (Mandatory!) user CDN token
     --version, -v <string version>    template version, parent version is used if not specified
     --size, -s <string size>          template preferred size ("tiny" - default, "small", "medium", "large", "huge")
     --local, -l                       exports template to local archive directory only without uploading to CDN
