@@ -3,14 +3,14 @@
 
 Options:
 
-    --token, -t <string token>	     token to access private templates in global repository
+    --token, -t <string token>	  CDN token to access private templates in global repository
 
 Examples:
 
     subutai import master
     subutai import management
     subutai import id:73e95ab2-b9f8-4ca9-bbf4-34e22fc6ebfc
-    subutai import foo@tom:1.0.0
+    subutai import foo@tom:1.0.0 -t 637b4cb391f0189adfe77ab4b3b4a85730a6f0af13b3751c491b2665d3118770
 
 Description:
 
@@ -27,7 +27,7 @@ Using the full template reference is preferable since template ID might change
 
 If Internet access is lost, or it is not possible to upload custom templates to the repository, the filesystem path `/var/snap/subutai/common/lxc/tmpdir/` could be used as local repository; the import sub command checks this directory if a requested published template or the global repository is not available.
 
-Importing example from local:
+Importing local template (from `var/snap/subutai/common/lxc/tmpdir`):
 
     subutai import {archive_name} --local
 
