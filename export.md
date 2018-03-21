@@ -3,11 +3,11 @@
 
 Options:
 
-    --token, -t <token>               sets the user token for uploading template to Kurjun server (MANDATORY)
-    --version, -v <string version>    template version
-    --size, -s <string size>          template preferred size ("tiny", "small", "medium", "large", "huge")
-    --local, -l                       exports template to local archive directory only
-    --private, -p                     flag sets the private option for template on Kurjun 
+    --token, -t <token>               Mandatory sets the user token for uploading template to CDN
+    --version, -v <string version>    template version, parent version is used if not specified
+    --size, -s <string size>          template preferred size ("tiny" - default, "small", "medium", "large", "huge")
+    --local, -l                       exports template to local archive directory only without uploading to CDN
+    --private, -p                     makes the template private on CDN 
 server
 
 Examples:
