@@ -28,9 +28,9 @@ The clone options are not intended for manual use: unless you're confident about
 A concrete template can be referenced while cloning by specifying its ID 
 
     subutai clone id:73e95ab2-b9f8-4ca9-bbf4-34e22fc6ebfc foo
-Or a full template reference can be used to always specify a concrete version of a template of a concrete owner,
+Or a full template reference (**name@owner:version**) can be used to always specify a concrete version of a template of a concrete owner,
 
-    subutai clone foo@tom:1.0.0 (name@owner:version)
+    subutai clone foo@tom:1.0.0 
 Using the full template reference is preferable since template ID might change
 
 <!--
