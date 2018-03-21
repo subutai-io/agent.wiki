@@ -25,7 +25,7 @@ Or a full template reference (**name@owner:version**) can be used to always spec
     subutai clone foo@tom:1.0.0 
 Using the full template reference is preferable since template ID might change
 
-If Internet access is lost, or it is not possible to upload custom templates to the repository, the filesystem path `/mnt/lib/lxc/tmpdir/` could be used as local repository; the import sub command checks this directory if a requested published template or the global repository is not available.
+If Internet access is lost, or it is not possible to upload custom templates to the repository, the filesystem path `/var/snap/subutai/common/lxc/tmpdir/` could be used as local repository; the import sub command checks this directory if a requested published template or the global repository is not available.
 
 Importing example from local:
 
@@ -35,7 +35,7 @@ The import binding handles security checks to confirm the authenticity and integ
 
 The import binding retrieves the latest available template version from repository.
 
-The repository supports public, group private (shared), and private files. Import without specifying a security token can only access public templates.  
+The repository supports public, group private (shared), and private files. Imports without specifying a cdn token can only access public templates.  
 
 `subutai import management` is a special operation which differs from the import of other templates. Besides the usual template deployment operations, "import management" demotes the template, starts its container, transforms the host network, and forwards a few host ports, etc. 
 
