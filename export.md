@@ -2,12 +2,11 @@
 `export [options] <container>` - exports a Subutai container
 
 Options:
-
-    --version, -v <string version>    template version
-    --size, -s <string size>          template preferred size ("tiny", "small", "medium", "large", "huge")
     --token, -t <token>               sets the user token for uploading template to Kurjun server (MANDATORY)
-    --local, -l                       exports template to local archive directory only
-    --private, -p                     flag sets the private option for template on Kurjun 
+    --version, -v <string version>    template version, parent version is used if not specified
+    --size, -s <string size>          template preferred size ("tiny", "small", "medium", "large", "huge"), default **tiny**
+    --local, -l                       exports template to local archive directory only without uploading to CDN
+    --private, -p                     flag sets the private option for template on CDN 
 server
 
 Examples:
@@ -19,7 +18,8 @@ Examples:
 
 Description:
 
-The export sub command prepares an archive from a template in the `/var/snap/subutai/common/lxc/tmpdir/` path. This archive can be moved to another Subutai peer and deployed as ready-to-use template or uploaded to Subutai's global template repository to make it widely available for others to use.
+The export sub command prepares an archive from a template in the `/var/snap/subutai/common/lxc/tmpdir/` path (only if **--local** switch is specified, otherwise template is uploaded to CDN and delete locally)
+This archive can be moved to another Subutai peer and deployed as ready-to-use template or uploaded to Subutai's global template repository to make it widely available for others to use.
 
 Export consist of two steps if the target is a container: container promotion to template (see "promote" command) and packing the template into the archive. If already a template just the packing of the archive takes place.
 
