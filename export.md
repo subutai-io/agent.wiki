@@ -19,7 +19,7 @@ Examples:
 
 Description:
 
-The export sub command prepares an archive from a template in the `/var/snap/subutai/common/lxc/tmpdir/` path (only if **--local** switch is specified, otherwise template is uploaded to CDN and delete locally).
+The export sub command prepares an archive from a template in the `/var/snap/subutai/common/lxc/tmpdir/` path (only if **--local** switch is specified, otherwise template is uploaded to CDN and removed locally).
 
 This archive can be moved to another Subutai peer and deployed as ready-to-use template or uploaded to Subutai's global template repository to make it widely available for others to use.
 
