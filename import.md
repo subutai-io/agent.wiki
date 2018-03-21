@@ -17,9 +17,11 @@ Description:
 The import command deploys a Subutai template on a Resource Host. The import algorithm works with both the global template repository and a local directory to provide more flexibility to enable working with published and custom local templates. Official published templates in the global repository have a overriding scope over custom local artifacts if there's any template naming conflict.
 
 A concrete template can be referenced while cloning by specifying its ID
+
     subutai clone id:73e95ab2-b9f8-4ca9-bbf4-34e22fc6ebfc foo
 
 Or a full template reference can be used to always specify a concrete version of a template of a concrete owner,
+
     subutai clone foo@tom:1.0.0 (name@owner:version)
 Using the full template reference is preferable since template ID might change
 
