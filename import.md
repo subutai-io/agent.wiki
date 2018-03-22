@@ -24,7 +24,7 @@ Or a full template reference (**name@owner:version**) can be used to always spec
 
     subutai clone foo@tom:1.0.0 
 Using the full template reference is preferable since template ID might change
-
+For details see how search by name and optional properties work https://github.com/subutai-io/cdn/wiki/Fetching-template-info-by-name
 If Internet access is lost, or it is not possible to upload custom templates to the repository, the filesystem path `/var/snap/subutai/common/lxc/tmpdir/` could be used as local repository; the import sub command checks this directory if a requested published template or the global repository is not available.
 
 Importing local template (from `var/snap/subutai/common/lxc/tmpdir`):
