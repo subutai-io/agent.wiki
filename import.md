@@ -4,7 +4,7 @@
 Options:
 
     --token, -t <string token>	  CDN token to access private templates in global repository
-
+    --local, -l                       Prefer to use local template archive
 Examples:
 
     subutai import master
