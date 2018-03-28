@@ -4,10 +4,14 @@
 
 Options:
 
-    ipaddr    shows host external IP address
-    system     system common information
-    quota    container's resource quota 
-
+    ipaddr    Shows host external IP address
+    system    System common information
+    quota     Container's resource quota 
+    ports     Used ports
+    os        Operational System name
+    id        GPG fingerprint
+    du        Disk Usage
+   
 Example:
 
     subutai info system localhost
