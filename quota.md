@@ -2,8 +2,9 @@
 `quota [options] <container> <resource> -s <quota>` - sets resource quotas for Subutai containers
 
 Options:
-
-    --threshold, -t <percent> alert threshold value
+    
+    --set value, -s value        set quota for the specified resource type (cpu, cpuset, ram, disk, network)
+    --threshold, -t <percent>    alert threshold value
 
 Examples:
 
