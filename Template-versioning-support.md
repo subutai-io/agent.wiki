@@ -9,7 +9,7 @@ Template can be referenced when importing/cloning in these ways:
 4. `subutai import id:{template-id}`
 
 When using way (1), the template is searched within the verified templates only (belonging to user **subutai**). The latest version of the template is fetched. 
-If optional `-t {CDN-TOKEN}` argument is passed, then the template is searched first within the user's own templates, then within the templates shared with the user, and in the very end, it is searched within verified templates.
+If optional `-t {CDN-TOKEN}` argument is passed, then the template is searched first within the user's own templates, then within the templates shared with the user, and, in the very end, it is searched within the verified templates.
 
 When using way (2), the template is searched within the templates of user **tom**. The latest version of the template is fetched.
 
