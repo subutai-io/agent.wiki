@@ -17,7 +17,7 @@ When using way (3), the template is searched within the templates of user **tom*
 
 When using way (3), the exact template is fetched.
 
-Note: `subutai clone` command also uses the same semantic for specifying source templates for cloning.
+Note: `subutai clone` command also uses the same ways for specifying source templates for cloning.
 
 ### Importing parent templates
 
