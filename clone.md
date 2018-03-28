@@ -6,7 +6,7 @@ Options:
     --ipaddr, -i "<IPv4>/<mask> <vlan tag>"	            Set container IP address and VLAN
     --env, -e <string id>	                            Set environment id for container    
     --token, -t <string token>	                    CDN token to clone private and shared templates  
-    ---secret -s <cdn token>                            Console secret
+    --secret -s <cdn token>                             Console secret
 
 Examples:
   
