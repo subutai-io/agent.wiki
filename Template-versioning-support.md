@@ -44,4 +44,4 @@ This simple directory structure allows tools to iterate over the installed templ
 ### Template removal
 
 To remove template from the system, we use `subutai destroy -t foo@tom:1.0.0` command.
-We need to specify a full template reference. We might remove a template by a partial reference however this is risky and is not explicit.
+We need to specify a full template reference.
