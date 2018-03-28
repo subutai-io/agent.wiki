@@ -18,4 +18,23 @@ When using way (3), the exact template is fetched.
 
 
 ### Importing parent templates
-TODO
+
+Template can depend on parent templates. When installing a template, system also installs all parent templates.
+The parent templates are referenced precisely using `name@user:version` obtained from the child template's **config** file.
+
+
+### Template installation paths
+
+A template gets installed to the partition `/var/snap/subutai/common/lxc`, namely to `/var/snap/subutai/common/lxc/templates`. (Containers get installed to `/var/snap/subutai/common/lxc/containers`).
+
+Inside **templates** directory, a template is installed in the following path `name/owner/version`.
+For example, for template **foo** of owner **tom** and version **1.0.0**, the full path would look like this:
+`/var/snap/subutai/common/lxc/templates/foo/tom/1.0.0`. This allows to have multiple versions of the same template installed in parallel, e.g.:
+`/var/snap/subutai/common/lxc/templates/foo/tom/1.0.0`
+`/var/snap/subutai/common/lxc/templates/foo/tom/2.0.0`
+`/var/snap/subutai/common/lxc/templates/foo/tom/3.0.0`
+
+Also this allows to have multiple identically named templates of different owners to be installed in parallel, e.g.:
+
+`/var/snap/subutai/common/lxc/templates/foo/tom/1.0.0`
+`/var/snap/subutai/common/lxc/templates/foo/jerry/1.0.0`
