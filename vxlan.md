@@ -3,12 +3,12 @@
 
 Options:
 
-    --create, -c value	    create VXLAN tunnel
-    --delete, -d value	    delete VXLAN tunnel
-    --list, -l			    list VXLAN tunnels
-    --remoteip, -r value	VXLAN tunnel remote IP
-    --vlan, --vl value	    tunnel VLAN
-    --vni, -v value	        VXLAN tunnel VNI
+    --create, -c value      Create VXLAN tunnel
+    --delete, -d value      Delete VXLAN tunnel
+    --list, -l              List VXLAN tunnels
+    --remoteip, -r value    VXLAN tunnel remote IP
+    --vlan, --vl value      Tunnel VLAN
+    --vni, -v value         VXLAN tunnel VNI
 
 Example:
 
