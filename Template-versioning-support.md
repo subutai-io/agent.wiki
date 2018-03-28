@@ -38,3 +38,5 @@ Also this allows to have multiple identically named templates of different owner
 
 `/var/snap/subutai/common/lxc/templates/foo/tom/1.0.0`
 `/var/snap/subutai/common/lxc/templates/foo/jerry/1.0.0`
+
+This simple directory structure allows tools to iterate over the installed templates and easily determine what templates of what versions/owners exist in the system.
