@@ -13,6 +13,7 @@ protocol - specifies required protocol for mapping and might be http, https, tcp
 -p|--policy - balancing methods (round-robin by default, least_time, hash, ip_hash)
 -l|--list - list mapped ports
 -r|--remove - optional flags shows that specified mapping should be removed. If not set, "add" operation is assumed
+--sslbackend - ssl backend in https upstream
 ```
 Examples:
 
