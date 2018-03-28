@@ -40,3 +40,8 @@ Also this allows to have multiple identically named templates of different owner
 `/var/snap/subutai/common/lxc/templates/foo/jerry/1.0.0`
 
 This simple directory structure allows tools to iterate over the installed templates and easily determine what templates of what versions/owners exist in the system.
+
+### Template removal
+
+To remove template from the system, we use `subutai destroy -t foo@tom:1.0.0` command.
+We need to specify a full template reference. We might remove a template by a partial reference however this is risky and is not explicit.
