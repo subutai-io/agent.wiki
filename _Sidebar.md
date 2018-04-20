@@ -16,7 +16,6 @@
 <details><summary><a href=https://github.com/subutai-io/agent/wiki/CLI><b>CLI</b></a></summary>
    
    [attach](https://github.com/subutai-io/agent/wiki/attach)    
-   [backup](https://github.com/subutai-io/agent/wiki/backup)    
    [batch](https://github.com/subutai-io/agent/wiki/batch)    
    [cleanup](https://github.com/subutai-io/agent/wiki/cleanup)    
    [clone](https://github.com/subutai-io/agent/wiki/clone)    
@@ -35,7 +34,6 @@
    [promote](https://github.com/subutai-io/agent/wiki/promote)    
    [proxy](https://github.com/subutai-io/agent/wiki/proxy)    
    [quota](https://github.com/subutai-io/agent/wiki/quota)    
-   [restore](https://github.com/subutai-io/agent/wiki/restore)    
    [start](https://github.com/subutai-io/agent/wiki/start)    
    [stop](https://github.com/subutai-io/agent/wiki/stop)    
    [tunnel](https://github.com/subutai-io/agent/wiki/tunnel)    
