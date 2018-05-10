@@ -9,6 +9,7 @@
 <details><summary><a href=https://github.com/subutai-io/agent/wiki/Maintenance><b>Maintenance</b></a></summary>
 
    [How to collect logs](https://github.com/subutai-io/agent/wiki/How-to-collect-logs)
+   [How to add additional RH to peer](https://github.com/subutai-io/agent/wiki/How-to-add-second-RH-to-peer)
 </details>
 
 <details><summary><a href=https://github.com/subutai-io/agent/wiki/CLI><b>CLI</b></a></summary>
