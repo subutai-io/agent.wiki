@@ -1,5 +1,5 @@
 #### Attach
-`attach [options] <container name>` - attach to container
+`attach <container name>` [command] - attach to container
 
 Example: 
 
