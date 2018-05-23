@@ -6,7 +6,6 @@ Options:
     --container, -c	  containers only
     --template, -t	  templates only
     --info, -i	      detailed container info
-    --ancestor, -a	  with ancestors
     --parent, -p	  with parent
 
 Examples:
