@@ -1,3 +1,5 @@
+_This document is still work in progress._
+
 `Checkpoint/Restore In Userspace`, or `CRIU`, is an utility to checkpoint/restore a process tree. It is commonly used with lxd and docker to provide live snapshot/restore functionality, and sometimes a step forward to live migration of container at run time preserving all necessary status to a persistent storage.
 
 ## Installation of CRIU
