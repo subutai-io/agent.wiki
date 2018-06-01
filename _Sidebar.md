@@ -4,7 +4,10 @@
 
 [**Service Discovery**](https://github.com/subutai-io/agent/wiki/Service-Discovery)
 
+[**Live Migration**](https://github.com/subutai-io/agent/wiki/Live-Migration)
+
 [**Ansible Module**](https://github.com/subutai-io/ansible)
+
 
 <details><summary><a href=https://github.com/subutai-io/agent/wiki/Maintenance><b>Maintenance</b></a></summary>
 
