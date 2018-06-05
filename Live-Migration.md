@@ -73,7 +73,13 @@ Also there's a helper script called `criu-ns` which can assist to restore in a p
 1. Create a container by cloning `debian-stretch` template: `subutai clone debian-stretch test`
 2. Add `lxc.tty = 0` to its config: `echo "lxc.tty = 0 >> /var/lib/lxc/test/config`
 3. Start the container: `subutai start test`
-4. Find out the real PID of the container, here we have `20807`.
+4. Find out PID of the container:
+```
+root@debian:~# lxc-ls --active -f -F PID test
+PID
+20807
+```
+
 5. Find out the tty number using python:
 ```
 root@debian:/var/lib/lxc/test# python
@@ -85,7 +91,14 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> print "tty[%x:%x]" % (st.st_rdev, st.st_dev)
 tty[8801:11]
 ```
-6. Dump the container:
+
+6. Find out the veth MAC address:
+```
+root@debian:~# grep lxc.network.veth.pair /var/lib/lxc/test/config | cut -f3 -d' = '
+00163ec24665
+```
+
+7. Dump the container:
 ```
 /usr/sbin/criu dump --tcp-established --file-locks --link-remap \
   --manage-cgroups=full --ext-mount-map auto \
@@ -97,7 +110,8 @@ tty[8801:11]
   --freeze-cgroup /sys/fs/cgroup/freezer///lxc/test \
   --external tty[8801:11]
 ```
-7. Restore the container
+
+8. Restore the container
 
 ## Useful resources
 1. [Container Migration Around the World](https://rhelblog.redhat.com/2017/10/12/container-migration-around-the-world/)
