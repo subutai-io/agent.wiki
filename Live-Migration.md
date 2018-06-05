@@ -159,7 +159,7 @@ test            STOPPED         eth0
   --ext-mount-map console:/dev/pts/0 \
   --external veth[eth0]:00163ec24665
 ```
-Here we are using fd[1] for convenience of demostration, but creating a new fd and give it to criu will be better.
+Here we are using `fd[1]` for convenience of demonstration, but creating a new fd and give it to criu will be better.
 
 11. Check the container's running state:
 ```
