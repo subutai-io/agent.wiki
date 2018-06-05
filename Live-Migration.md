@@ -5,8 +5,8 @@ _This document is still work in progress._
 ## Installation of CRIU
 
 CRIU run mostly in user space, but some features from the Linux are required to be fully functional:
-1. Linux >= 3.11, whereas >=4.4 is recommended
-2. iproute2 >=3.5.0 for dumping network namespaces
+1. Linux >= 3.11, whereas >= 4.15 is recommended
+2. iproute2 >= 3.5.0 for dumping network namespaces
 3. ptrace must be allowed
 
 The software is packaged in both Debian Sid and Ubuntu 18.04. With either of the two distributions we can install the utility with a single command: `apt update && apt install criu`
@@ -69,7 +69,7 @@ root      8226  0.0  0.0  12784   940 pts/0    S+   04:32   0:00 grep nginx
 
 Also there's a helper script called `criu-ns` which can assist to restore in a pseudo-container
 
-# Checkpoint & Restore a container
+# Checkpoint & Restore an unprivileged container
 1. Create a container by cloning `debian-stretch` template: `subutai clone debian-stretch test`
 2. Add `lxc.tty = 0` to its config: `echo "lxc.tty = 0 >> /var/lib/lxc/test/config`
 3. Start the container: `subutai start test`
@@ -79,10 +79,10 @@ root@debian:~# lxc-ls --active -f -F PID test
 PID
 20807
 ```
-
-5. Find out the tty number using python:
+5. Create the folder for dumping: `mkdir -p /root/dumps/test`
+6. Find out the tty number using python:
 ```
-root@debian:/var/lib/lxc/test# python
+root@debian:~# python
 Python 2.7.13 (default, Nov 24 2017, 17:33:09)
 [GCC 6.3.0 20170516] on linux2
 Type "help", "copyright", "credits" or "license" for more information.
@@ -91,28 +91,84 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> print "tty[%x:%x]" % (st.st_rdev, st.st_dev)
 tty[8801:11]
 ```
-
-6. Find out the veth MAC address:
+7. Find out the veth MAC address:
 ```
 root@debian:~# grep lxc.network.veth.pair /var/lib/lxc/test/config | cut -f3 -d' = '
 00163ec24665
 ```
-
-7. Dump the container:
+8. Dump the container:
 ```
-/usr/sbin/criu dump --tcp-established --file-locks --link-remap \
-  --manage-cgroups=full --ext-mount-map auto \
-  -t 20807 -D /root/dump/test/ \
-  --enable-external-sharing --enable-external-masters \
+/usr/sbin/criu dump --tcp-established --file-locks --link-remap --manage-cgroups=full \
+  --ext-mount-map auto --enable-external-sharing --enable-external-masters \
+  --enable-fs hugetlbfs --enable-fs tracefs \
+  -D /root/dumps/test -o /root/dumps/test/dump.log \
   --cgroup-root name=systemd:/lxc/test \
-  --ext-mount-map /dev/console:console \
+  --cgroup-root devices:/lxc/test \
+  --cgroup-root freezer:/lxc/test \
+  --cgroup-root cpu,cpuacct:/lxc/test \
+  --cgroup-root pids:/lxc/test \
+  --cgroup-root blkio:/lxc/test \
+  --cgroup-root cpuset:/lxc/test \
+  --cgroup-root net_cls,net_prio:/lxc/test \
+  --cgroup-root perf_event:/lxc/test \
+  --cgroup-root memory:/lxc/test \
+  --ext-mount-map /sys/fs/fuse/connections:sys/fs/fuse/connections \
+  --ext-mount-map /home:home \
+  --ext-mount-map /opt:opt \
+  --ext-mount-map /var:var \
+  -t 20807 \
   --skip-in-flight \
   --freeze-cgroup /sys/fs/cgroup/freezer///lxc/test \
-  --external tty[8801:11]
+  --ext-mount-map /dev/console:console --external tty[8801:11] \
+  --force-irmap \
+  --leave-running
 ```
+Here we don't need `--leave-running` in real deployment, it can be dangerous because the running process may modify various system state. But agent will restart the container anyways when it's not aware of a stop request, so we stop the container manually in next step.
+9. Make sure the container is stopped:
+```
+root@debian:~# subutai stop test
+INFO[2018-06-04 18:53:39] test stopped
+root@debian:~# subutai list -i
+NAME            STATE   IP      Interface
+----            -----   --      ---------
+management      STOPPED         eth0
+test            STOPPED         eth0
+```
+10. Restore the container:
+```
+/usr/sbin/criu restore --tcp-established --file-locks --link-remap --manage-cgroups=full \
+  --ext-mount-map auto --enable-external-sharing --enable-external-masters \
+  --enable-fs hugetlbfs --enable-fs tracefs \
+  -D /root/dumps/test -o /root/dumps/test/restore.log \
+  --cgroup-root name=systemd:/lxc/test \
+  --cgroup-root devices:/lxc/test \
+  --cgroup-root freezer:/lxc/test \
+  --cgroup-root cpu,cpuacct:/lxc/test \
+  --cgroup-root pids:/lxc/test \
+  --cgroup-root blkio:/lxc/test \
+  --cgroup-root cpuset:/lxc/test \
+  --cgroup-root net_cls,net_prio:/lxc/test \
+  --cgroup-root perf_event:/lxc/test \
+  --cgroup-root memory:/lxc/test \
+  --ext-mount-map sys/fs/fuse/connections:/sys/fs/fuse/connections \
+  --ext-mount-map home:/var/lib/lxc/test/home \
+  --ext-mount-map opt:/var/lib/lxc/test/opt \
+  --ext-mount-map var:/var/lib/lxc/test/var \
+  --root /usr/lib/x86_64-linux-gnu/lxc/rootfs \
+  --restore-detached --restore-sibling --inherit-fd fd[1]:tty[8801:11] \
+  --ext-mount-map console:/dev/pts/0 \
+  --external veth[eth0]:00163ec24665
+```
+Here we are using fd[1] for convenience of demostration, but creating a new fd and give it to criu will be better.
 
-8. Restore the container
-
+11. Check the container's running state:
+```
+root@debian:~# subutai list -i
+NAME            STATE   IP              Interface
+----            -----   --              ---------
+management      STOPPED                 eth0
+test            RUNNING 10.10.10.32     eth0
+```
 ## Useful resources
 1. [Container Migration Around the World](https://rhelblog.redhat.com/2017/10/12/container-migration-around-the-world/)
 2. [Container Live Migration using runC and CRIU](https://rhelblog.redhat.com/2016/12/08/container-live-migration-using-runc-and-criu/)
