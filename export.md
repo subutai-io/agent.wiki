@@ -7,16 +7,14 @@ Options:
     --version, -v <string version>    template version, parent version is used if not specified
     --size, -s <string size>          template preferred size ("tiny" - default, "small", "medium", "large", "huge")
     --local, -l                       exports template to local archive directory only without uploading to CDN
-    --private, -p                     makes the template private on CDN 
 server
     --name, -n                        template name
 
 Examples:
 
-    subutai export container1 -t 637b4cb391f0189adfe77ab4b3b4a85730a6f0af13b3751c491b2665d3118770 
-    subutai export -v 1.0.1-beta -s medium container2 -t 637b4cb391f0189adfe77ab4b3b4a85730a6f0af13b3751c491b2665d3118770 
-    subutai export c1 -t 637b4cb391f0189adfe77ab4b3b4a85730a6f0af13b3751c491b2665d3118770 -p
-    subutai export c2 -t 637b4cb391f0189adfe77ab4b3b4a85730a6f0af13b3751c491b2665d3118770
+    subutai export container1 -n {template-name} -t {token} 
+    subutai export -v 1.0.1 -s medium container2 -t {token} 
+    subutai export c2 -t {token}
 
 Description:
 
