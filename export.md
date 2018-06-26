@@ -6,8 +6,7 @@ Options:
     --token, -t <token>               (Mandatory!) user CDN token
     --version, -v <string version>    template version, parent version is used if not specified
     --size, -s <string size>          template preferred size ("tiny" - default, "small", "medium", "large", "huge")
-    --local, -l                       exports template to local archive directory only without uploading to CDN
-
+    --local, -l                       exports template to local template cache only without uploading to CDN
     --name, -n                        template name
 
 Examples:
@@ -18,7 +17,7 @@ Examples:
 
 Description:
 
-The export sub command prepares an archive from a template in the `/var/cache/subutai` path 
+The export sub command prepares an archive from a template in the template cache (`/var/cache/subutai`)
 
 This archive can be moved to another Subutai peer and deployed as ready-to-use template or uploaded to Subutai's global template repository to make it widely available for others to use.
 
