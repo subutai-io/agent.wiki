@@ -25,7 +25,7 @@ Or a full template reference (**name@owner:version**) can be used to always spec
 
 Using the full template reference is preferable since template ID might change.
 
-For details see how searching by name and optional properties works https://github.com/subutai-io/cdn/wiki/Fetching-template-info-by-name
+For details see how searching by name and optional properties works https://github.com/subutai-io/bazaar/wiki/How-to-fetch-template-metadata-by-name
 
 Importing local template :
 
