@@ -10,7 +10,7 @@ Examples:
 
     subutai quota container1 ram
     subutai quota container1 cpuset -s 0-1
-    subutai quota container1 rootfs -s 3 -t 80
+    subutai quota container1 disk -s 3 
 
 Description:
 
