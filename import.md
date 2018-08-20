@@ -1,14 +1,14 @@
 #### Import
-`import	[options] <template>` - import a Subutai template
+`import	<template>` - import a Subutai template
 
 Options:
 
-    --local, -l                       use local template archive
+    --local, -l                       (ver <=7, removed since 8 ) use local template archive
 Examples:
 
     subutai import management
     subutai import id:{template-id}
-    subutai import foo@tom:1.0.0 -t {token}
+    subutai import foo@tom:1.0.0 
 
 Description:
 
@@ -30,11 +30,12 @@ For details see how searching by name and optional properties works https://gith
 
 Importing local template :
 
-    subutai import {path-to-template-archive} --local
+    subutai import {path-to-template-archive}
 
 
 `subutai import management` is a special operation which differs from the import of other templates. Besides the usual template deployment operations, "import management" clones management container, starts its, transforms the host network, and forwards a few host ports, etc. 
 
+**Note** the switch `--local` is removed from version >= 8
 <!--
 PARENT_PATH: /CLI
 ORIGIN: github
