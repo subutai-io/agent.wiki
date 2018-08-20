@@ -6,15 +6,18 @@ Options:
 
     ipaddr    Shows host external IP address
     system    System common information
-    quota     Container's resource quota 
+    qu        Container's quota usage
+    du        Container's disk usage
     ports     Used ports
     os        Operational System name
-    id        GPG fingerprint
-    du        Disk Usage
+    id        GPG fingerprint of rh/container
    
 Example:
 
-    subutai info system localhost
+    subutai info system    returns system info of rh
+    subutai info id [container-name]    returns id of rh, of container if container name specified 
+    subutai info du {container-name}    returns disk usage of container in bytes
+    subutai info qu {container-name}    returns resource usage of container in %
 
 Description:
 
