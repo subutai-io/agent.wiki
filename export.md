@@ -23,7 +23,8 @@ The export sub command prepares an archive from a template in the template cache
 This archive can be moved to another Subutai peer and deployed as ready-to-use template or uploaded to Subutai's global template repository to make it widely available for others to use.
 
 Configuration values for template metadata parameters can be overridden on export, like the recommended container size when the template is cloned using -s option. The template's version can also specified on export so the import command can use it to request specific versions. 
-Since agent version 8 , the switch `--version/-v` changed to `--ver/-r`
+
+**Note** Since agent version 8 , the switch `--version/-v` changed to `--ver/-r`
 
 <!--
 PARENT_PATH: /CLI
