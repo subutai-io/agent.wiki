@@ -1,4 +1,4 @@
-#### Hostname
+#### Hostname 
 `hostname <container name> <new name>` - sets the hostname of a container
 
 `hostname <new RH name>` - sets the hostname of a RH
@@ -10,9 +10,16 @@ Example:
     subutai hostname RH1
 
 
+### Note
+Since agent version 8, **hostname** command format changed to:
+    
+    subutai hostname rh my-rh-1
+
+    subutai hostname con container1 my-c1
+
 Description:
 
-Hostname command changes container or RH configs to apply a new name for the it. Used for internal SS purposes.
+Hostname command changes container or RH configs to apply a new name for the it. Used for internal purposes.
 
 <!--
 PARENT_PATH: /CLI
