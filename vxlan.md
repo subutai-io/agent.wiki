@@ -1,4 +1,7 @@
 #### Vxlan
+_Important: See Version 8 section below_
+
+
 `subutai vxlan <options> <arguments>` - manage VXLAN tunnels
 
 Options:
@@ -13,6 +16,18 @@ Options:
 Example:
 
     subutai vxlan --create vxlan1 --remoteip 10.220.22.2 --vlan 100 --vni 12345
+
+
+#### Version 8
+Since agent version 8, format of **vxlan** command changed:
+
+    subutai vxlan add vxlan1 --remoteip 10.220.22.2 --vlan 100 --vni 12345
+    
+    subutai vxlan list
+
+    subutai vxlan rm vxlan1
+
+
 
 Description:
 
