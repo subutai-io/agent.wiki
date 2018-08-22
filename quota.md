@@ -16,7 +16,7 @@ Examples:
 
 
 #### Version 8
-Since agent version 8, format of proxy command changed:
+Since agent version 8, format of **quota** command changed:
 
     subutai quota get -c container1 -r cpu
     subutai quota set -c container1 -r cpu 25
