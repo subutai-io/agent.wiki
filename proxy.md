@@ -36,7 +36,7 @@ Since agent version 8, format of **proxy** command changed:
 
     subutai proxy dom rm {vlan}
 
-    subutai proxy check {vlan}
+    subutai proxy dom check {vlan}
 
     subutai proxy host add {vlan} {container ip [:port]}
     subutai proxy host add 100 172.12.13.14:8008
