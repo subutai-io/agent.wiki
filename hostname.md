@@ -1,4 +1,6 @@
 #### Hostname 
+_Important: See Version 8 section below_
+
 `hostname <container name> <new name>` - sets the hostname of a container
 
 `hostname <new RH name>` - sets the hostname of a RH
@@ -10,7 +12,7 @@ Example:
     subutai hostname RH1
 
 
-### Note
+### Version 8
 Since agent version 8, **hostname** command format changed to:
     
     subutai hostname rh my-rh-1
