@@ -1,5 +1,8 @@
 # Map
 
+_Important: See Version 8 section below_
+
+
 `subutai map <protocol> -i|--internal <socket> -e|--external [RH port] -d|--domain [domain name] -c|--cert [path] -p|--policy [balance method] [-r|--remove]` - create port mapping
 
 
@@ -49,6 +52,15 @@ tcp     46558    172.16.31.4:3306
 http    8080     172.16.25.12:80    example.com
 http    8080     172.16.25.13:80    example.com
 ```
+
+#### Version 8
+Since agent version 8, format of **map** command changed:
+    subutai map list / subutai map ls
+    subutai map ls -p http|https|tcp|udp
+
+    subutai map add -p tcp -i 172.16.25.13:80 -e 8080 -n example.com
+
+To specify protocol `-p` option must be passed (e.g. `-p http`), `-d` option has been renamed to `-n` (e.g. `-d example.com`), `-p` option (balancing policy) has been renamed to `-l` (e.g. `-l round-robin`)
 
 Description:
 
