@@ -55,10 +55,13 @@ http    8080     172.16.25.13:80    example.com
 
 #### Version 8
 Since agent version 8, format of **map** command changed:
+
     subutai map list / subutai map ls
     subutai map ls -p http|https|tcp|udp
 
     subutai map add -p tcp -i 172.16.25.13:80 -e 8080 -n example.com
+
+    subutai map rm -e 8080
 
 To specify protocol `-p` option must be passed (e.g. `-p http`), `-d` option has been renamed to `-n` (e.g. `-d example.com`), `-p` option (balancing policy) has been renamed to `-l` (e.g. `-l round-robin`)
 
