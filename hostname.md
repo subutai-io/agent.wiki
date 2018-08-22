@@ -12,7 +12,7 @@ Example:
     subutai hostname RH1
 
 
-### Version 8
+#### Version 8
 Since agent version 8, **hostname** command format changed to:
     
     subutai hostname rh my-rh-1
