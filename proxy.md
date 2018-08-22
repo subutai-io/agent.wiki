@@ -1,4 +1,7 @@
 #### Proxy
+_Important: See Version 8 section below_
+
+
 `proxy <add|check|del> <vlan tag> <options>` - Subutai reverse proxy configuration
 
 Options:
@@ -24,6 +27,24 @@ Examples:
     subutai proxy add 100 -h 10.10.0.20
     subutai proxy check 100 -h 10.10.0.20
     subutai proxy del 100 -d
+
+#### Version 8
+Since agent version 8, format of **proxy** command changed:
+
+    subutai proxy domain add {vlan} {domain}
+    subutai proxy dom add 100 example.com - p round-robin - f /path/to/PEM-cert
+
+    subutai proxy dom rm {vlan}
+
+    subutai proxy check {vlan}
+
+    subutai proxy host add {vlan} {container ip [:port]}
+    subutai proxy host add 100 172.12.13.14:8008
+   
+    subutai proxy host rm 100 172.12.13.14:8008
+
+    subutai proxy host check 100 172.12.13.14:8008
+
 
 Description:
 
