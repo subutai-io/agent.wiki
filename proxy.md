@@ -32,7 +32,7 @@ Examples:
 Since agent version 8, format of **proxy** command changed:
 
     subutai proxy domain add {vlan} {domain}
-    subutai proxy dom add 100 example.com - p round-robin - f /path/to/PEM-cert
+    subutai proxy dom add 100 example.com -b round-robin -f /path/to/PEM-cert
 
     subutai proxy dom rm {vlan}
 
