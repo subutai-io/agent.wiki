@@ -69,8 +69,6 @@ Description:
 
 As a result, external socket and exit code 0 will be returned if command succeeded, otherwise exit code will be 1. When desired RH port is not specified, random free port is being assigned automatically.
 
-TODO: multi-domain support on single socket is not implemented yet.
-
 note: partially, new binding overlaps with subutai proxy command, but in sake of compatibility we should keep both of them for a while
 
 <!--
