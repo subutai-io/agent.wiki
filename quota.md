@@ -6,7 +6,7 @@ _Important: See Version 8 section below_
 
 Options:
     
-    --set value, -s value        set quota for the specified resource type (cpu, cpuset, ram, disk, network)
+    --set value, -s value        set quota for the specified resource type (cpu, ram, disk)
 
 Examples:
 
@@ -25,10 +25,8 @@ Description:
 
 Quota command controls container's quotas and thresholds. Available resources:  
 - cpu, %
-- cpuset, available cores
 - ram, Mb
-- network, Kbps
-- rootfs/home/var/opt, Gb  
+- disk, Gb  
 
 The clone operation, sets no quotas for new containers; quotas need to be configured with quota command after a clone operation.
 
