@@ -1,3 +1,5 @@
+DEPRECATED
+
 #### Proxy
 _Important: See Version 8 section below_
 
