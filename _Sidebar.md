@@ -31,7 +31,6 @@
    [list](https://github.com/subutai-io/agent/wiki/list)    
    [map](https://github.com/subutai-io/agent/wiki/map)    
    [metrics](https://github.com/subutai-io/agent/wiki/metrics)    
-   [proxy](https://github.com/subutai-io/agent/wiki/proxy)    
    [quota](https://github.com/subutai-io/agent/wiki/quota)    
    [start](https://github.com/subutai-io/agent/wiki/start)    
    [stop](https://github.com/subutai-io/agent/wiki/stop)    
