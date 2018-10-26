@@ -13,7 +13,7 @@ Filters can be applied to avoid such collisions:
 
 - You may also set the fingerprint of the desired Management Server.
 
-  The fingerprint of Management Server can be seen on the About page, **ID** parameter.
+  The fingerprint of Management Server can be seen on the About page of its Console, the **ID** parameter.
 
   Create a Subutai Agent configuration file to override defaults:
   `/etc/subutai/agent.conf`
