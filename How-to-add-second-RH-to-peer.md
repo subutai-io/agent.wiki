@@ -11,7 +11,10 @@ Filters can be applied to avoid such collisions:
 	host = 192.168.1.2
   ```
 
-- You may also set the fingerprint of the desired Management server: 
+- You may also set the fingerprint of the desired Management Server.
+
+  The fingerprint of Management Server can be seen on the About page, **ID** parameter.
+
   Create a Subutai Agent configuration file to override defaults:
   `/etc/subutai/agent.conf`
 
