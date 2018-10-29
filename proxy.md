@@ -52,3 +52,8 @@ It allows to set the following policies: rr (which means round robin), sticky (s
 #### subcommands parameters:
 
 - Parameter `--server` is the proxied upstream server if form `ip:port`, for example, `172.1.2.3:4567`
+
+<!--
+PARENT_PATH: /CLI
+ORIGIN: github
+-->
