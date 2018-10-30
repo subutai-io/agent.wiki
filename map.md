@@ -51,10 +51,6 @@ http    8080     172.16.25.12:80    example.com
 http    8080     172.16.25.13:80    example.com
 ```
 
-Description:
-
-As a result, external socket and exit code 0 will be returned if command succeeded, otherwise exit code will be 
-
 <!--
 PARENT_PATH: /CLI
 ORIGIN: github
