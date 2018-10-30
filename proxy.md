@@ -36,7 +36,7 @@ subutai proxy srv add -t https-test.com-443 -s 172.1.2.3:4567
 
 ### Parameters
 
-- Parameter `--protocol` sets the protocol for the proxy and ca be one of the following: http/https/tcp/udp
+- Parameter `--protocol` sets the protocol for the proxy and can be one of the following: http/https/tcp/udp
 - Parameter `--balancing` sets local balancing strategy for distributing requests to proxied servers.
 It allows to set the following policies: rr (which means round robin), sticky (sticks client IP to an upstream server) and lcon (routes request to server with least connections)
 - Parameter `--port` sets port on which proxy will receive requests and pass to proxied (upstream) servers. Port will listen on all interfaces i.e. 0.0.0.0:{port}
@@ -46,12 +46,12 @@ It allows to set the following policies: rr (which means round robin), sticky (s
 - Parameter `--domain` is mandatory
 - if `--certificate` is passed, it must contain a x509 certificate and private key together in PEM format.
   If `--certificate` is missing, Subutai will attempt to obtain Lets Encrypt certificate for the specified domain
-- Parameter `--redirect` attempts to redirect traffic on port http/80 to https/{specified-port} if port 80 is available for this domain
+- Parameter `--redirect` attempts to redirect traffic on port http/80 to https/{specified-port}, if port 80 is available for this domain
 - Parameter `--sslbackend` designates that proxied (upstream) server(s) serve https traffic.
 
-#### subcommands parameters:
+#### **srv** subcommand parameters:
 
-- Parameter `--server` is the proxied upstream server if form `ip:port`, for example, `172.1.2.3:4567`
+- Parameter `--server` is the proxied upstream server in form `ip:port`, for example, `172.1.2.3:4567`
 
 <!--
 PARENT_PATH: /CLI
