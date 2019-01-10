@@ -48,7 +48,7 @@ It allows to set the following policies: rr (which means round robin), sticky (s
   If `--certificate` is missing, Subutai will attempt to obtain Lets Encrypt certificate for the specified domain
 - Parameter `--redirect` attempts to redirect traffic on port http/80 to https/{specified-port}, if port 80 is available for this domain
 - Parameter `--sslbackend` designates that proxied (upstream) server(s) serve https traffic.
-
+- Parameter `--http2` used to enable **http2** protocol
 #### **srv** subcommand parameters:
 
 - Parameter `--server` is the proxied upstream server in form `ip:port`, for example, `172.1.2.3:4567`
