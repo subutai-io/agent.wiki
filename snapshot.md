@@ -37,7 +37,7 @@ subutai snapshot rollback --container foo --partition home --label snap-01012019
 ### Parameters
 
 - Parameter `--container` specifies a name of target container
-- Parameter `--partition` specifies a target partition of container (home|rootfs|var|opt|parent|all). *parent* means parent dataset of container e.g. for container *foo* it is `/var/lib/subutai/lxc/foo`, for partition *home* it is `/var/lib/subutai/lxc/foo/home`. *all* is applicable only for create command and means all `home, rootfs, var, opt and parent`.
+- Parameter `--partition` specifies a target partition of container (home|rootfs|var|opt|parent|all). *parent* means parent dataset of container e.g. for container **foo** it is `/var/lib/subutai/lxc/foo`, for partition *home* it is `/var/lib/subutai/lxc/foo/home`. *all* is applicable only for **create** command and means all `home, rootfs, var, opt and parent`.
 
 - Parameter `--label` specifies a unique name of snapshot
 
