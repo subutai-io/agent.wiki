@@ -18,7 +18,9 @@
 <details><summary><a href=https://github.com/subutai-io/agent/wiki/CLI><b>CLI</b></a></summary>
    
    [attach](https://github.com/subutai-io/agent/wiki/attach)    
-   [batch](https://github.com/subutai-io/agent/wiki/batch)    
+   [batch](https://github.com/subutai-io/agent/wiki/batch)   
+   [backup](https://github.com/subutai-io/agent/wiki/backup)    
+   [cdn](https://github.com/subutai-io/agent/wiki/cdn)    
    [cleanup](https://github.com/subutai-io/agent/wiki/cleanup)    
    [clone](https://github.com/subutai-io/agent/wiki/clone)    
    [config](https://github.com/subutai-io/agent/wiki/config)    
