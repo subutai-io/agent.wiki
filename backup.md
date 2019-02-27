@@ -29,7 +29,7 @@ INFO[2019-02-27 12:17:52] foo started
 
 ```
 
-#### restore
+#### recreate
 ```
 subutai clone debian-stretch bar --backup /var/cache/subutai/foo.tar.gz
 INFO[2019-02-27 12:19:00] bar started                                  
