@@ -51,3 +51,8 @@ INFO[2019-02-27 12:26:57] File test.dat uploaded to CDN:
 - Argument `id` - id of file on CDN
 - Parameter `-t/--token` - user CDN token
 - Parameter `-f/--file` - path to file to upload to CDN
+
+<!--
+PARENT_PATH: /CLI
+ORIGIN: github
+-->
