@@ -28,6 +28,11 @@ INFO[2019-02-27 12:17:52] foo got backed up to /var/cache/subutai/foo.tar.gz
 INFO[2019-02-27 12:17:52] foo started 
 
 ```
+#### Parameters
+
+- Argument `container` name of container to create backup of (required)
+- Parameter `--destination` directory where {container-name}.tar.gz backup archive will be saved (optional)
+
 
 #### recreate
 ```
@@ -36,11 +41,9 @@ INFO[2019-02-27 12:19:00] bar started
 INFO[2019-02-27 12:19:00] bar with ID 27363612D39C310F64E4EECB4B6B5C687AD228D5 successfully cloned 
 ```
 
-### Parameters
+#### Parameters
 
-- Argument `container` name of container to create backup of
-- Parameter `--destination` directory where {container-name}.tar.gz backup archive will be dumped to  
-- Parameter `--backup` path to backup file to recreate container from
+- Parameter `--backup` path to backup file to recreate container from (optional)
 
 
 <!--
