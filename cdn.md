@@ -30,6 +30,10 @@ INFO[2019-02-27 12:25:21] Downloading test.dat
 INFO[2019-02-27 12:25:22] File test.dat downloaded to /var/cache/subutai
 ```
 
+#### Parameters
+- Argument `id` - id of file on CDN
+- Parameter `--destination` directory where a file from CDN will be downloaded (optional)
+
 #### upload
 ````
 subutai cdn put -t 7b77a56e-9649-4f5d-b038-96d6c91db457 -f /var/cache/subutai/test.dat
@@ -47,10 +51,8 @@ INFO[2019-02-27 12:26:57] File test.dat uploaded to CDN:
 ````
 
 #### Parameters
-
-- Argument `id` - id of file on CDN
-- Parameter `-t/--token` - user CDN token
-- Parameter `-f/--file` - path to file to upload to CDN
+- Parameter `-t/--token` - user CDN token (mandatory)
+- Parameter `-f/--file` - path to file to upload to CDN (mandatory)
 
 <!--
 PARENT_PATH: /CLI
