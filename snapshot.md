@@ -56,6 +56,17 @@ subutai snapshot receive --container bar --file /var/cache/subutai/foo_snap-0101
 - Parameter `--force` applicable to `rollback` command, indicates whether to remove all more recent snapshots if any when rolling back to specified one
 - Parameter `--file` full path to file containing snapshots
 
+
+### Restore container
+
+To restore a container, after using the `subutai receive ...` command, the command `subutai restore ...` must be executed:
+
+```
+subutai restore bar -e {env-id} -n {ip/mask vlan} -s {secret}
+```
+
+for parameters description, see [clone](https://github.com/subutai-io/agent/wiki/clone)
+
 <!--
 PARENT_PATH: /CLI
 ORIGIN: github
