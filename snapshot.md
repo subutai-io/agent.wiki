@@ -59,7 +59,7 @@ subutai snapshot receive --container bar --file /var/cache/subutai/foo_snap-0101
 
 ### Restore container
 
-To restore a container, after using the `subutai receive ...` command, the command `subutai restore ...` must be executed:
+To restore a container, after using the `subutai snapshot receive ...` command, the command `subutai restore ...` must be executed:
 
 ```
 subutai restore bar -e {env-id} -n {ip/mask vlan} -s {secret}
