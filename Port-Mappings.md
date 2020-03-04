@@ -1,4 +1,4 @@
-In a case, when p2p environment was recreated manually, port mappings for SSH will no longer work. In this case port mapping should be recreate manually, using [map](map) command. 
+In a case, when p2p environment was recreated manually, port mappings for SSH will no longer work. In this case port mapping should be recreated manually as well, using [map](map) command. 
 
 First, you need to understand what IPs and ports are present in your environment. (TBD)
 
