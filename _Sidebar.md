@@ -4,6 +4,9 @@
 
 [**Service Discovery**](https://github.com/subutai-io/agent/wiki/Service-Discovery)
 
+
+[**Troubleshooting**](https://github.com/subutai-io/agent/wiki/Troubleshooting)
+
 [**Live Migration**](https://github.com/subutai-io/agent/wiki/Live-Migration)
 
 [**Ansible Module**](https://github.com/subutai-io/ansible)
