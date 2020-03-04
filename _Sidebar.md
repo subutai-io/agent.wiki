@@ -4,13 +4,14 @@
 
 [**Service Discovery**](https://github.com/subutai-io/agent/wiki/Service-Discovery)
 
-
-[**Troubleshooting**](https://github.com/subutai-io/agent/wiki/Troubleshooting)
-
 [**Live Migration**](https://github.com/subutai-io/agent/wiki/Live-Migration)
 
 [**Ansible Module**](https://github.com/subutai-io/ansible)
 
+<details><summary><a href=https://github.com/subutai-io/agent/wiki/Troubleshooting><b>Troubleshooting</b></a></summary>
+
+   [Port Mappings](https://github.com/subutai-io/agent/wiki/Port-Mappings)<br/>
+</details>
 
 <details><summary><a href=https://github.com/subutai-io/agent/wiki/Maintenance><b>Maintenance</b></a></summary>
 
